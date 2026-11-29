@@ -81,3 +81,9 @@ Decisión (Jaime, 25/11): cada red con su propio texto y a su hora pico; Instagr
 - TikTok, 25 videos: mediana 151 vistas; tope 201. El único video muy bajo (5 vistas) fue una excepción.
 - Conclusión: el video con persona real en alta calidad ya mueve la mediana de Instagram por arriba de la base. Los reels de plantilla todavía bajan el promedio.
 - Cambios de hoy: los 2 reels abren con Jaime hablando en el primer segundo y con el precio como pregunta en pantalla ("¿$15.5M por esta casa?"). Subtítulos grandes de su voz, música baja mientras habla. El carrusel es comparativo (fórmula 6: dos precios, misma privada).
+
+## 29/11/2026 · Métricas del 22 al 28/11 (Metricool)
+- Instagram, 17 reels: mediana 30 vistas (base 24/11: 33; 28/11: 36) y salto en 3 s 68.8% (base 69%). Mejores: 161 y 156 vistas. Los reels del 28/11 llevan pocas horas y todavía no cuentan completos.
+- TikTok, 28 videos: mediana 149 vistas; tope 213.
+- Conclusión: la mediana de Instagram bajó un poco porque entraron reels nuevos con pocas horas de vida; el salto sigue igual. TikTok se mantiene estable en unas 150 vistas.
+- Cambios de hoy: el 28/11 salieron 4 reels en Instagram en un mismo día. Antes de repetir ese volumen, mido el lunes cuánto sacó cada uno; si cada reel baja, propongo a Jaime volver a 2 reels diarios en Instagram y mandar el resto solo a TikTok y Facebook.
