@@ -1,4 +1,4 @@
-# 29/11/2026 · Vassari con Jaime + CUORE Cumbres (propuesta)
+# 29/11/2026 · Vassari con Jaime + CUORE Cumbres (autorizado y programado; v2: Almahá y Vassari son desarrollos distintos de Ruba)
 
 Fuentes: video IMG_9538 (carpeta "VASSARI CAMPAÑA – MATERIAL", autorizado por Jaime 23/11 como B3) y V007 (carpeta "Aprobado para publicar"). Ficha Vassari: copy del 21/11 y carpeta "Vassari-Venta-2,010mdp" ($2,010,000, 3 rec., 2 baños, 80.93 m², escrituración inmediata, Infonavit, Fovissste y bancario). CUORE: en venta, sin precio.
 
