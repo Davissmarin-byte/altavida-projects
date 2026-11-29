@@ -232,3 +232,10 @@ Qué cambia:
 - Nunca: Jacqueline Yepez ni las personas que Jaime tachó.
 - Quitados por Jaime el 25/11/2026 (circulados en rojo), fuera de todo proyecto y edición: V017 (IMG_0356), V024 (IMG_9750), V029 (IMG_4782), V035 (IMG_9152), V036 (IMG_3601) y V040 (IMG_0360). Los originales siguen en Drive; solo no se usan.
 - V008, V009, V034, V041, V045 y V077: Jaime confirmó el 25/11/2026 que sí se pueden usar (cada pieza editada sigue pasando por su autorización).
+
+## 13. Enfoque de venta (Jaime, 29/11/2026)
+
+- Se vende la oportunidad, no al desarrollador. El nombre del desarrollo o del constructor puede aparecer (lonas, letreros, una mención), pero el gancho y el texto van sobre las ventajas: precio, apartado, amenidades, ubicación, plusvalía, entrega o escrituración.
+- Llamado a la acción: invitar a agendar la cita o la visita al showroom o al departamento muestra ("Agenda tu visita: escríbenos 'PALABRA' al WhatsApp…"). No se ofrece "te mandamos precios o planos": eso no vende.
+- Mercado objetivo más alto: el gancho "deja de pagar renta" sale del contenido de la página. Datos: en Instagram, con láminas, dio 12 vistas y 75% de salto (22/11); en TikTok los ganchos de entrada (Infonavit 502, "dejaste de rentar" 398) atraen a comprador de crédito, no al de ticket alto. Lo que más mueve las vistas es la persona real a cámara (142 a 348 vistas), no el gancho.
+- Ganchos para ticket alto: inversión y plusvalía ("Así se ve una inversión de $X en Cancún"), estilo de vida ("Tu tarde en…"), escasez real ("Frente al lago ya no hay más") y cita ("Te lo enseño en persona").
