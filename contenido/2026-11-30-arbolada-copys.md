@@ -9,7 +9,7 @@ Cortado: nombre de la calle, "precio reducido/rebajado", "110 m² de terreno" (f
 ## Reel · 19:00 · IG, FB, TikTok, YouTube
 Así se ve una casa de $4.1M en Cancún 🏡
 
-3 recámaras, 3 baños y 153 m² de construcción, con piso de mármol, escaleras con cristal templado, cochera para 3 autos y vista al área verde. Apartas con $50,000.
+3 recámaras, 3 baños y 153 m² de construcción, con piso de mármol, escaleras con cristal templado, cochera para 2 autos y vista al área verde. Apartas con $50,000.
 
 📅 Agenda tu visita y te la enseño en persona: escríbenos "ARBOLADA" al WhatsApp 998 430 9472.
 
@@ -20,11 +20,11 @@ Así se ve una casa de $4.1M en Cancún 🏡
 Primer comentario: ¿Qué día te queda venir a conocerla? Escríbenos "ARBOLADA" al WhatsApp 998 430 9472 y te agendamos.
 
 ## TikTok extra 1 · 12:00 (cochera, mármol y escaleras, 17 s)
-Así se ve una casa de $4.1M en Cancún: cochera para 3 autos, frente a área verde y mármol en toda la casa. Agenda tu visita: escríbenos "ARBOLADA" al WhatsApp 998 430 9472. #Cancun #CasasEnCancun #BienesRaicesCancun #CancunRealEstate #CasaEnVenta #Plusvalia #InmueblesCancun #AltaVidaInmuebles
+Así se ve una casa de $4.1M en Cancún: cochera para 2 autos, frente a área verde y mármol en toda la casa. Agenda tu visita: escríbenos "ARBOLADA" al WhatsApp 998 430 9472. #Cancun #CasasEnCancun #BienesRaicesCancun #CancunRealEstate #CasaEnVenta #Plusvalia #InmueblesCancun #AltaVidaInmuebles
 
 ## TikTok extra 2 · 16:00 (baños y recámara principal, 18 s)
 Mármol en toda la casa por $4.1M en Cancún, y la recámara principal con vista al área verde. Te la enseño en persona: escríbenos "ARBOLADA" al WhatsApp 998 430 9472. #Cancun #CasasEnCancun #BienesRaicesCancun #CancunRealEstate #CasaEnVenta #Plusvalia #InmueblesCancun #AltaVidaInmuebles
 
 ## Kit personal
-Estado: "Hoy te enseño esta casa en Cancún: mármol en toda la casa, 3 recámaras y cochera para 3 autos. ¿Quieres conocerla? Agendamos tu visita 👇"
+Estado: "Hoy te enseño esta casa en Cancún: mármol en toda la casa, 3 recámaras y cochera para 2 autos. ¿Quieres conocerla? Agendamos tu visita 👇"
 Marketplace: "Casa de 3 recámaras con mármol en Cancún · $4,100,000". Descripción: "3 recámaras, 3 baños, 153 m² de construcción, piso de mármol, clósets de parota y cristal templado. Cochera para 3 autos y frente a área verde. Apartas con $50,000. Agenda tu visita."
