@@ -27,4 +27,4 @@ Mármol en toda la casa por $4.1M en Cancún, y la recámara principal con vista
 
 ## Kit personal
 Estado: "Hoy te enseño esta casa en Cancún: mármol en toda la casa, 3 recámaras y cochera para 2 autos. ¿Quieres conocerla? Agendamos tu visita 👇"
-Marketplace: "Casa de 3 recámaras con mármol en Cancún · $4,100,000". Descripción: "3 recámaras, 3 baños, 153 m² de construcción, piso de mármol, clósets de parota y cristal templado. Cochera para 3 autos y frente a área verde. Apartas con $50,000. Agenda tu visita."
+Marketplace: "Casa de 3 recámaras con mármol en Cancún · $4,100,000". Descripción: "3 recámaras, 3 baños, 153 m² de construcción, piso de mármol, clósets de parota y cristal templado. Cochera para 2 autos y frente a área verde. Apartas con $50,000. Agenda tu visita."
