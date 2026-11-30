@@ -87,3 +87,10 @@ Decisión (Jaime, 25/11): cada red con su propio texto y a su hora pico; Instagr
 - TikTok, 28 videos: mediana 149 vistas; tope 213.
 - Conclusión: la mediana de Instagram bajó un poco porque entraron reels nuevos con pocas horas de vida; el salto sigue igual. TikTok se mantiene estable en unas 150 vistas.
 - Cambios de hoy: el 28/11 salieron 4 reels en Instagram en un mismo día. Antes de repetir ese volumen, mido el lunes cuánto sacó cada uno; si cada reel baja, propongo a Jaime volver a 2 reels diarios en Instagram y mandar el resto solo a TikTok y Facebook.
+
+## 30/11/2026 · Reporte del lunes (23 al 29/11)
+- Instagram, 17 reels: mediana 36 vistas (base 24/11: 33) y salto en 3 s 64.1% (base 69%): mejor en las dos cifras. Tope: 162 y 162 vistas.
+- TikTok, 30 videos: mediana 132.5 vistas; tope 269. Los videos del 28 y 29/11 todavía llevan pocas horas (1 a 23 vistas) y bajan la mediana.
+- Hoja "Medición · Proyecto Ventas 90 días", pestaña Registro: sigue vacía. Sin registro no se puede saber qué pieza trae citas.
+- Conclusión: el salto en 3 s bajó 5 puntos con los reels de persona real y gancho de precio. Falta medir los de Jaime del 28 y 29/11 completos (el miércoles).
+- Cambios de hoy: se mantiene persona real al inicio, beneficio en vez de nombre de desarrollo y llamado a agendar cita (Jaime, 29/11). El miércoles comparo los 4 reels de Instagram del 28/11 contra los días de 2 reels.
