@@ -94,3 +94,10 @@ Decisión (Jaime, 25/11): cada red con su propio texto y a su hora pico; Instagr
 - Hoja "Medición · Proyecto Ventas 90 días", pestaña Registro: sigue vacía. Sin registro no se puede saber qué pieza trae citas.
 - Conclusión: el salto en 3 s bajó 5 puntos con los reels de persona real y gancho de precio. Falta medir los de Jaime del 28 y 29/11 completos (el miércoles).
 - Cambios de hoy: se mantiene persona real al inicio, beneficio en vez de nombre de desarrollo y llamado a agendar cita (Jaime, 29/11). El miércoles comparo los 4 reels de Instagram del 28/11 contra los días de 2 reels.
+
+## 01/12/2026 · Métricas del 24 al 30/11 (Metricool)
+- Instagram, 15 reels: mediana 36 vistas (base 24/11: 33) y salto en 3 s 68.8% (base 69%). Mejores: 165 y 163 vistas. Envíos: 4 en total.
+- TikTok, 28 videos: mediana 133.5 vistas; tope 286.
+- Conclusión: Instagram se sostiene arriba de la base, pero el salto volvió a 69%. Los reels con tope (165 y 163) son de persona real; los de menos de 25 vistas son láminas o reels del mismo producto repetido.
+- Queda poco material nuevo con voz: de la carpeta "Aprobado para publicar" quedan clips sin voz o de menos de 15 s. Hace falta que Jaime y Kenia graben clips a cámara.
+- Cambios de hoy: alta gama con video real nuevo (Puerto Cancún desde el agua, IMG_6421), Jaime en pantalla desde el primer segundo en el Reel 2, carrusel de valor ("Qué revisa el notario") para generar guardados, y llamado a agendar cita con palabra clave distinta por pieza (MARINA, VISITA, NOTARIO).
