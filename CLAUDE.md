@@ -54,6 +54,7 @@
 - Antes de entregar contenido lo reviso contra @docs/terminado-contenido.md y digo qué puntos pasan y cuáles no.
 - Viene en el formato de cada red (reel, historia, post o Marketplace) con el logo y los colores de Alta Vida Inmuebles.
 - Queda en Google Drive (Alta Vida – Contenido diario), en carpeta por fecha, con enlace que probé que descarga, listo para WhatsApp; conservo todas las versiones (v1, v2) y no las borro, sirven para otras redes y para lo que pida el cliente.
+- En Drive solo va lo utilizable, en calidad completa (Jaime, 01/12/2026): imágenes, copys y listas para cotizar. No se suben copias ligeras de vista previa. Los videos en alta calidad pesan más de lo que deja subir el conector; se entregan con su enlace de descarga directa.
 - Dice a qué cliente va dirigida, qué resultado espera (mensajes, citas o leads calificados) y cómo se mide.
 - Elijo yo los hashtags más virales para venta de propiedades en Cancún, según el producto.
 - Etiqueto a todas las cuentas y personas con el nombre Alta Vida Inmuebles; si dudo de una, pregunto.
