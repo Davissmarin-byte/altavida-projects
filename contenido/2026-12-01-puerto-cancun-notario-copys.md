@@ -1,13 +1,13 @@
-# 01/12/2026 · Puerto Cancún, Jaime revisa y guía del notario (PROPUESTA, sin programar)
+# 01/12/2026 · Puerto Cancún, Jaime revisa y guía del notario (AUTORIZADO por Jaime, programado en Metricool)
 
 Drive: https://drive.google.com/drive/folders/1N31QeL5DviWcwJT60djsq8Gux2Am7Qo2
 Precios mencionados: ninguno. Ninguna pieza lleva teléfono, dirección ni nombre de desarrollo.
 
 ## Reel 1 · 12:30 · "Tu tarde en Puerto Cancún" (IG, FB, TikTok, YouTube Short)
 - Material: IMG_6421.MOV (Drive, Jaime 1/12), APTO 1080x1920, 11.8 Mbps. Usado de 0 a 16.5 s (sin las personas de espaldas del final).
-- Audio original: motor y viento, sin voz útil (transcripción: ruido). Lleva pista01 de música.
+- Audio original: motor y viento, sin voz útil (transcripción: ruido). Lleva música nueva (ver biblioteca).
 - Texto en pantalla: "Tu tarde en Puerto Cancún" / "Torres frente a la marina" / "Marina, yates y atardecer" / "Así se vive la alta gama en Cancún · Departamentos y residencias de lujo" / "Te lo enseño en persona · Agenda tu recorrido por Puerto Cancún".
-- HQ: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/5105b46e-8529-4f0e-9442-5ab3d0b093c9.mp4 (19.6 s)
+- HQ: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/3e284093-c1da-41c2-935b-97a04b9ccd7d.mp4 (v2, 19.6 s, música tropical). Metricool 449455285
 - Cliente: inversionista y comprador de lujo, local y de otras ciudades. Resultado: mensajes "MARINA" y citas de recorrido. Medición: vistas, salto en 3 s, envíos y mensajes por palabra clave.
 
 Descripción:
@@ -40,10 +40,10 @@ Primer comentario:
 ¿Qué es lo que más te preocupa al comprar: el papeleo, el crédito o el precio? Escríbenos "NOTARIO" al WhatsApp 998 430 9472 y lo revisamos juntos.
 
 ## Reel 2 · 19:00 · "Antes de enseñártelo, lo reviso yo" (IG, FB, TikTok, YouTube Short)
-- Material: V010 de "Aprobado para publicar" (4K, APTO), Jaime en recuadro recorriendo un departamento. Usado de 0 a 11.5 s; se cortó el final donde entra otra persona con casco.
-- Audio original sin voz. Lleva pista01 de música.
+- Material: V010 de "Aprobado para publicar" (4K, APTO), Jaime en recuadro recorriendo un departamento. Video completo (17.8 s): Jaime autorizó a la persona con casco el 01/12.
+- Audio original sin voz. Lleva música nueva (ver biblioteca).
 - Texto en pantalla: "Antes de enseñártelo, lo reviso yo · Jaime Marín · Alta Vida Inmuebles" / "1. Distribución · Que los espacios fluyan" / "2. Luz natural · Sala y comedor con ventanales" / "3. Acabados de cocina · Cubiertas, gabinetes e iluminación" / "Te lo enseño en persona · Agenda tu visita".
-- HQ: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/cd67d0b5-71a0-4caa-a5e6-7e16b67210a8.mp4 (14.6 s)
+- HQ: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/558f09dc-d06e-4f00-8110-4cf66e6bd47a.mp4 (v2, 20.9 s, video completo y música deep house). Metricool 449455470
 - Cliente: familia o inversionista que valora la atención y el tiempo. Resultado: citas. Medición: vistas, salto en 3 s, envíos y mensajes "VISITA".
 
 Descripción:
@@ -66,3 +66,9 @@ Perfil personal (Facebook e Instagram):
 Esta tarde así se ve Puerto Cancún desde el agua. Llevo 24 años en Cancún y sigo enamorado de esta zona. Si estás pensando en invertir en alta gama, te la enseño en persona: mándame mensaje.
 
 Marketplace: hoy no va anuncio nuevo (las piezas del día no llevan precio de ficha). Siguen activos los de Real Aurora y Arbolada.
+
+## Programado (01/12, PENDING, sin boost)
+- 12:30 Reel Puerto Cancún (IG, FB, TikTok, YouTube): 449455285
+- 17:30 Carrusel notario (IG, FB, TikTok): 449455375
+- 19:00 Reel Jaime revisa (IG, FB, TikTok, YouTube): 449455470
+- 20:00 Historia (IG y FB): 449455567

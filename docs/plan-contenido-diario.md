@@ -200,7 +200,8 @@ Objetivo: que el comprador y el inversionista de ticket alto nos vean todos los 
 - Videos del 4 al 8 de noviembre (serie de marca y crédito): de 20 a 71 vistas, de 64% a 85% se salta.
 - TikTok: ganan los ganchos de precio de entrada (Infonavit 502 vistas, "POV dejaste de rentar" 398) y los carruseles de fotos rinden igual que los videos.
 - Decisión: al menos 1 de los 2 reels diarios lleva persona real o avatar con voz; todos llevan música; el gancho va en los primeros 2 s.
-- Música: pista propia generada en Higgsfield (ElevenLabs Music), guardada en Drive en "Biblioteca · Clips cortos reutilizables".
+- Música: pistas propias generadas en Higgsfield (ElevenLabs Music), guardadas en Drive en "Biblioteca · Clips cortos reutilizables".
+- Rotación de música (Jaime, 01/12/2026: "acorde al entorno según las tendencias"): 6 pistas nuevas y no se repite la misma pista dos días seguidos ni en los 2 reels del mismo día. Afro house para atardecer y marina; deep house para interiores; tropical para playa y exteriores; cinemática para consejos de Jaime o Kenia; lo-fi para noche; latin house para eventos. La pista01 original solo de reserva.
 
 ## 10 bis. Mejora continua automática
 
