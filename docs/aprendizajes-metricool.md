@@ -101,3 +101,11 @@ Decisión (Jaime, 25/11): cada red con su propio texto y a su hora pico; Instagr
 - Conclusión: Instagram se sostiene arriba de la base, pero el salto volvió a 69%. Los reels con tope (165 y 163) son de persona real; los de menos de 25 vistas son láminas o reels del mismo producto repetido.
 - Queda poco material nuevo con voz: de la carpeta "Aprobado para publicar" quedan clips sin voz o de menos de 15 s. Hace falta que Jaime y Kenia graben clips a cámara.
 - Cambios de hoy: alta gama con video real nuevo (Puerto Cancún desde el agua, IMG_6421), Jaime en pantalla desde el primer segundo en el Reel 2, carrusel de valor ("Qué revisa el notario") para generar guardados, y llamado a agendar cita con palabra clave distinta por pieza (MARINA, VISITA, NOTARIO).
+
+## 02/12/2026 · Reporte del miércoles (25/11 al 1/12)
+- Instagram, 15 reels: mediana 38 vistas (base 24/11: 33) y salto en 3 s 62.5% (base 69%). Mejores: 167 y 165 vistas. Envíos: 4 en total.
+- TikTok, 29 videos: mediana 136 vistas; tope 287.
+- Reels del 1/12 con pocas horas al corte: 17, 30, 1 y 12 vistas (todavía no cuentan completos).
+- Hoja Registro: sigue vacía. Sin palabra clave anotada no se puede atribuir ninguna cita a una pieza.
+- Conclusión: tercera medición seguida arriba de la base en vistas y abajo en salto. Lo que mejor retiene sigue siendo la persona real en los primeros segundos.
+- Cambios de hoy: los dos reels con persona real y textos abajo para no tapar caras; música distinta por reel (latin house y afro house); carrusel de valor ("Preventa o entrega inmediata") para generar guardados.
