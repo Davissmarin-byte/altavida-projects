@@ -1,4 +1,4 @@
-# 02/12/2026 · Equipo frente al mar, Jaime en depto con terraza y guía preventa (PROPUESTA, sin programar)
+# 02/12/2026 · Equipo frente al mar, Jaime en depto con terraza y guía preventa (AUTORIZADO por Jaime, programado: 451310475, 451311450, 451311808, 451311977)
 
 Precios mencionados: ninguno. Sin teléfono, dirección ni nombre de desarrollo en las piezas.
 Música: Reel 1 latin house (06), Reel 2 afro house (01b). Ninguna repite la de ayer.
