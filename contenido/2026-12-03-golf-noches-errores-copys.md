@@ -1,4 +1,4 @@
-# 03/12/2026 · Golf, noches en Cancún y 3 errores al comprar (PROPUESTA, sin programar)
+# 03/12/2026 · Golf, noches en Cancún y 3 errores al comprar (AUTORIZADO por Jaime, programado: 452523813, 452531386, 452535731, 452537668)
 
 Precios mencionados: ninguno. Sin teléfono, dirección ni nombre de desarrollo en las piezas.
 Música: Reel 1 tropical (03), Reel 2 lo-fi (05). No repiten las de ayer.
