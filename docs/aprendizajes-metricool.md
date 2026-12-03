@@ -109,3 +109,10 @@ Decisión (Jaime, 25/11): cada red con su propio texto y a su hora pico; Instagr
 - Hoja Registro: sigue vacía. Sin palabra clave anotada no se puede atribuir ninguna cita a una pieza.
 - Conclusión: tercera medición seguida arriba de la base en vistas y abajo en salto. Lo que mejor retiene sigue siendo la persona real en los primeros segundos.
 - Cambios de hoy: los dos reels con persona real y textos abajo para no tapar caras; música distinta por reel (latin house y afro house); carrusel de valor ("Preventa o entrega inmediata") para generar guardados.
+
+## 03/12/2026 · Métricas del 26/11 al 2/12 (Metricool)
+- Instagram, 15 reels: mediana 27 vistas (base 24/11: 33) y salto en 3 s 60.1% (base 69%). Mejores: 167 y 90. Los reels del 1 y 2/12 llevan pocas horas al corte (14 a 46 vistas).
+- TikTok, 28 videos: mediana 140.5 vistas; tope 290.
+- Conclusión: el salto sigue bajando (60%), pero la mediana de vistas cayó porque la semana incluye reels muy recientes. Se vuelve a medir el viernes con los reels completos.
+- Material: quedan muy pocos clips sin usar con Jaime o Kenia. Sin clips nuevos, el lunes ya no hay persona real disponible.
+- Cambios de hoy: dos reels de estilo de vida con Jaime (golf y noche), música distinta a la de ayer, carrusel de valor "3 errores al comprar en Cancún".
