@@ -60,3 +60,9 @@ Primer comentario:
 Estado de WhatsApp (Reel 1): Viernes en Cancún. Si este fin de semana quieres ver opciones para vivir o invertir, escríbeme y te agendo.
 Perfil personal: 24 años vendiendo en Cancún me enseñaron algo: la ubicación vale más que los acabados. Si estás buscando, te ayudo a elegir bien.
 Marketplace: sin anuncio nuevo (las piezas no llevan precio de ficha).
+
+## Cambio (Jaime, 04/12 tarde)
+- Reel "Viernes en Cancún" v2: se quitó el tramo del beso (7.0 a 11.7 s del original V070). La acompañante es Kenia. 11.8 s, música latin house.
+- HQ v2: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/4e2221ee-0a9b-4f3c-b6ab-a2084eecec1d.mp4
+- Programado hoy 17:45 (id 454755800). "Desayuno al aire libre" 19:00 (id 454749027). Carrusel e historia: sin autorizar todavía.
+- La versión "Fin de semana en Cancún" del sábado usa el mismo clip con el beso: queda descartada.
