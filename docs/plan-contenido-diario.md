@@ -19,7 +19,7 @@ Regla de Jaime (25/11/2026): antes de pausar, quitar o detener un proyecto o una
 Flujo de autorización (no se negocia):
 0. Las piezas se preparan UN DÍA ANTES y se le mandan a Jaime en horario laboral, antes de las 13:00 de Cancún, nunca a última hora de la noche (Jaime, 04/12/2026). La tarea diaria corre a las 11:37 y prepara el contenido de mañana.
 1. Clau edita y sube cada pieza a Drive, en la carpeta del día en que se publica, como propuesta.
-2. Clau manda a Jaime los enlaces y el texto de cada pieza, con la transcripción de lo que se dice y los precios o datos que se mencionan.
+2. Clau manda a Jaime el video o la imagen de cada pieza directo en el chat para que lo vea antes de subirlo (Jaime, 04/12/2026), además de los enlaces y el texto de cada pieza, con la transcripción de lo que se dice y los precios o datos que se mencionan.
 3. Solo con el visto bueno de Jaime se programa en Metricool. Sin respuesta, no se publica.
 
 Edición de los reels con persona (lo que funciona según los datos y el manual de videos):
