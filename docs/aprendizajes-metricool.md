@@ -116,3 +116,12 @@ Decisión (Jaime, 25/11): cada red con su propio texto y a su hora pico; Instagr
 - Conclusión: el salto sigue bajando (60%), pero la mediana de vistas cayó porque la semana incluye reels muy recientes. Se vuelve a medir el viernes con los reels completos.
 - Material: quedan muy pocos clips sin usar con Jaime o Kenia. Sin clips nuevos, el lunes ya no hay persona real disponible.
 - Cambios de hoy: dos reels de estilo de vida con Jaime (golf y noche), música distinta a la de ayer, carrusel de valor "3 errores al comprar en Cancún".
+
+## 04/12/2026 · Reporte del viernes (27/11 al 3/12)
+- Instagram, 15 reels: mediana 26 vistas (base 24/11: 33) y salto en 3 s 60.1% (base 69%). Tope 167. Envíos casi en cero (1).
+- TikTok, 25 videos: mediana 139 vistas; tope 290.
+- Hoja Registro: sigue vacía. Cero mensajes atribuidos a una pieza en 3 semanas de medición.
+- Qué retiene más: persona real a cámara en los primeros 2 s (salto 40 a 57%). Lo que menos: láminas y tomas sin persona (75 a 92%).
+- Lo que no funcionó esta semana: los reels de estilo de vida sin voz bajan el salto, pero no suben las vistas; Instagram sigue en 25 a 45 vistas por reel. Falta voz de Jaime o Kenia a cámara.
+- Siguiente semana: si llegan los clips con voz, 1 reel diario de Jaime o Kenia hablando a cámara (consejo o propiedad). La fórmula ganadora de TikTok (precio de entrada) va solo al kit personal y a Marketplace.
+- Material: ya no quedan clips sin usar con persona en "Aprobado para publicar". Sin clips nuevos, el lunes no hay reel con persona real.
