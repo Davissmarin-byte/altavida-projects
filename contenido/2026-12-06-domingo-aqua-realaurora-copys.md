@@ -47,3 +47,10 @@ Primer comentario: ¿Lo comprarías para vivir o para rentar? Agenda tu visita: 
 - Real Aurora: inversionista de $2–4M que busca plusvalía. Meta: mensajes "AURORA" y citas al showroom.
 - Aqua: familia o empresario de $7–8M que busca casa amplia con alberca. Meta: mensajes "AQUA" y visitas.
 - Medición: vistas, % que se salta en 3 s, envíos (Metricool) y mensajes por palabra clave (Coordinación).
+
+## Programado en Metricool (Jaime: "Si, prográmalos", 05/12/2026)
+- 12:30 Reel Real Aurora · id 455576073 · IG, FB, TikTok, YT Short · PENDING
+- 17:30 Carrusel Aqua · id 455576285 · IG, FB, TikTok · PENDING
+- 19:00 Reel Aqua · id 455576398 · IG, FB, TikTok, YT Short · PENDING
+- 20:00 Historia Aqua · id 455576490 · IG, FB · PENDING
+Todo orgánico, sin boost. Drive: 1YH6Jk_KUtVJqAKeE4SOoj5e5rYeQ8ffo. Reel Aqua HQ: cloudfront 3028df97-7857-4f59-8cc0-b5a4337dc286.mp4
