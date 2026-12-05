@@ -125,3 +125,11 @@ Decisión (Jaime, 25/11): cada red con su propio texto y a su hora pico; Instagr
 - Lo que no funcionó esta semana: los reels de estilo de vida sin voz bajan el salto, pero no suben las vistas; Instagram sigue en 25 a 45 vistas por reel. Falta voz de Jaime o Kenia a cámara.
 - Siguiente semana: si llegan los clips con voz, 1 reel diario de Jaime o Kenia hablando a cámara (consejo o propiedad). La fórmula ganadora de TikTok (precio de entrada) va solo al kit personal y a Marketplace.
 - Material: ya no quedan clips sin usar con persona en "Aprobado para publicar". Sin clips nuevos, el lunes no hay reel con persona real.
+
+## 05/12/2026 · Métricas del 28/11 al 4/12 (Metricool, corte 11:00)
+- Instagram, 14 reels medidos: mediana 37 vistas (base 24/11: 33) y salto en 3 s 58.2% (base 69%). Envíos: 0. Los 2 reels del viernes 4/12 aún no aparecen.
+- Mejores: golf con Jaime 69 vistas (38% de salto, 9.2 s vistos), Jazmín $14M 64, Arbolada $4.1M 56 (8.9 s vistos).
+- Peores: los reels de Real Aurora hechos solo con renders o láminas: 17 vistas y 89% de salto ("Esto te compra $2,247,540"), 25 y 80% ("Un día viviendo"), 56 pero 85% ("Ubicación").
+- TikTok: mediana de unas 130 vistas. Tope Arbolada $4.1M (241) y comparativo Jazmines (225). Los carruseles de fotos de Real Aurora con desliza: 8 y 2 vistas.
+- Conclusión: en Instagram, el video real de propiedad o de Jaime retiene el doble que el render. Real Aurora necesita persona real (showroom, recorrido de la zona) para no quedarse en 15 a 25 vistas.
+- Aplicado a mañana (6/12): Aqua sale con fotos reales de la casa y gancho de precio en el primer segundo. El reel de renders de Real Aurora ya estaba aprobado; se mide y, si repite menos de 30 vistas, se propone a Jaime grabar en el showroom con él o con Kenia.
