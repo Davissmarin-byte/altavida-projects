@@ -66,3 +66,5 @@ Marketplace: sin anuncio nuevo (las piezas no llevan precio de ficha).
 - HQ v2: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/4e2221ee-0a9b-4f3c-b6ab-a2084eecec1d.mp4
 - Programado hoy 17:45 (id 454755800). "Desayuno al aire libre" 19:00 (id 454749027). Carrusel e historia: sin autorizar todavía.
 - La versión "Fin de semana en Cancún" del sábado usa el mismo clip con el beso: queda descartada.
+- v3 (Jaime: Kenia pasa la mano por sus labios en 11.7–13.4 s): solo 0–6.9 s de V070 + marina de IMG_6421 (3.5–8.5 s). 15 s. Jaime aprobó ("Sí") a las 22:38: programado hoy 22:50 (id 455023357). HQ: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/cf4f3220-489b-4240-aad0-4d23dec098aa.mp4
+- Desayuno 19:00: publicado en FB, TikTok y YouTube; en Instagram salió con aviso: no se pudo agregar a @kenrossell como colaborador. Se quitó @kenrossell de colaboradores en el reel de las 22:50.
