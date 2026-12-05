@@ -1,6 +1,6 @@
 # Domingo 06/12/2026 · Real Aurora + Aqua Lote 8 (propuesta para Jaime)
 
-Fuentes: ficha "Ficha técnica y copys - Aqua Residencial Lote 8 - 7,650,000" (Drive 16tgV-NEzY-C70BgpS1n_bhgN3IGdoVc1) y lista Real Aurora del 02/12. Fotos de Aqua: 22 nocturnas de Jaime (05/12). No se usan las que traen el letrero con teléfono (2254–2258, 2261, 2262). Sin m² de construcción hasta que Jaime confirme 301 o 288.26.
+Fuentes: ficha "Ficha técnica y copys - Aqua Residencial Lote 8 - 7,650,000" (Drive 16tgV-NEzY-C70BgpS1n_bhgN3IGdoVc1) y lista Real Aurora del 02/12. Fotos de Aqua: 22 nocturnas de Jaime (05/12). No se usan las que traen el letrero con teléfono (2254–2258, 2261, 2262). Construcción: 301 m² (Jaime, 05/12).
 
 | Hora | Pieza | Redes | Música |
 |---|---|---|---|
@@ -24,7 +24,8 @@ Así se ve una casa de $7,650,000 en Aqua Residencial, Cancún.
 🛁 5 baños completos y medio baño
 🚗 Cochera techada para 2 autos
 🌴 Jardín con alberca y roof garden con terraza techada
-🌳 Terreno de 211.47 m², frente a parque
+📐 301 m² de construcción en terreno de 211.47 m²
+🌳 Frente a parque
 Te la enseño en persona.
 📲 Agenda tu visita: escríbenos "AQUA" al WhatsApp 998 430 9472
 @altavidainmuebles @jamesdavid_marin @kenrossell @kenia.acosta_altavida @coordinacionventas.altavida @gaby.altavida @julie.altavida
@@ -54,3 +55,4 @@ Primer comentario: ¿Lo comprarías para vivir o para rentar? Agenda tu visita: 
 - 19:00 Reel Aqua · id 455576398 · IG, FB, TikTok, YT Short · PENDING
 - 20:00 Historia Aqua · id 455576490 · IG, FB · PENDING
 Todo orgánico, sin boost. Drive: 1YH6Jk_KUtVJqAKeE4SOoj5e5rYeQ8ffo. Reel Aqua HQ: cloudfront 3028df97-7857-4f59-8cc0-b5a4337dc286.mp4
+- 05/12: se agregaron los 301 m² de construcción al copy del carrusel (nuevo id 455579926) y del reel de Aqua (nuevo id 455580077). Kit personal v3 en Drive (10BEUhwtQJHUGmIqufzOWd6LFQRM0EY_t).
