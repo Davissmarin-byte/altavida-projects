@@ -56,3 +56,26 @@ Primer comentario: ¿Lo comprarías para vivir o para rentar? Agenda tu visita: 
 - 20:00 Historia Aqua · id 455576490 · IG, FB · PENDING
 Todo orgánico, sin boost. Drive: 1YH6Jk_KUtVJqAKeE4SOoj5e5rYeQ8ffo. Reel Aqua HQ: cloudfront 3028df97-7857-4f59-8cc0-b5a4337dc286.mp4
 - 05/12: se agregaron los 301 m² de construcción al copy del carrusel (nuevo id 455579926) y del reel de Aqua (nuevo id 455580077). Kit personal v3 en Drive (10BEUhwtQJHUGmIqufzOWd6LFQRM0EY_t).
+
+## Aqua v2 · interior (05/12, propuesta para Jaime)
+Fuente: 56 fotos y 1 video de día que subió Jaime el 05/12 a la carpeta del Lote 8 (IMG_2164–2228, 5712x4284, APTO). Datos de la ficha (Drive 177D3zUM…). Sin placas legibles; la camioneta del 2195 se ve sin placa.
+
+Carrusel (8): 1 portada alberca (2167) · 2 lo que incluye (2165) · 3 sala-comedor-cocina (2164) · 4 alberca (2174) · 5 escalera con ventanal (2195) · 6 baños (2194) · 7 terraza techada (2207) · 8 cierre.
+Drive (carpeta 2026-12-06): 1EIs3flDVzH_GwADjcRez5yVQ0fV-lDM4, 1Q05yqd7fZNoK5iQ0CcdyIGLN5s9v7hef, 19aq5Vmin1ArzK2h1UFXhOBHZ1XkEFzDB, 1xcTeXNCavim136MqHD6DzHYq6FqgKaEc, 10i9p7bHN7JoG3hZa4aL3VNFU64v-YUzV, 1_3WhWTsTUEWM-U2Z4FbZ1aJjctk1Fg8A, 13b2he6Z4goUMwQZ9yxFDOR1pOaVV8NVn, 1aryVfbHifNd-UsFlHmED1fIfgltxjd3A
+Reel (22.4 s, afro house 01b, CRF 18, 17.6 MB): https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/12db469c-d2c7-4a7e-adbc-2aac4ca1f253.mp4 (sha256 090c1a00…, verificado)
+Texto en pantalla: Así se ve por dentro $7,650,000 en Aqua · Sala, comedor y cocina · Alberca privada · Escalera con ventanal · 5 recámaras · 5 baños y medio · Terraza techada con vista al parque · Te la enseño en persona.
+
+Copy v2:
+Así se ve por dentro una casa de $7,650,000 en Aqua Residencial, Cancún.
+🏊 Alberca privada en tu jardín
+🍽️ Sala, comedor y cocina con isla en un solo espacio
+🏡 5 recámaras (2 funcionan como estudio)
+🛁 5 baños completos y medio baño
+🌿 Roof garden con terraza techada y vista al parque
+📐 301 m² de construcción en terreno de 211.47 m²
+Te la enseño en persona.
+📲 Agenda tu visita: escríbenos "AQUA" al WhatsApp 998 430 9472
+@altavidainmuebles @jamesdavid_marin @kenrossell @kenia.acosta_altavida @coordinacionventas.altavida @gaby.altavida @julie.altavida
+#Cancun #AquaCancun #CasasEnCancun #BienesRaicesCancun #CasaConAlberca #InversionInmobiliaria #Plusvalia #RivieraMaya #CasaEnVenta #AltaVidaInmuebles
+
+Primer comentario: ¿Qué te gusta más: la alberca o la terraza con vista al parque? Agenda tu visita: escríbenos "AQUA" al WhatsApp 998 430 9472.
