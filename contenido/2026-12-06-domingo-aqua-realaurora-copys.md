@@ -79,3 +79,11 @@ Te la enseño en persona.
 #Cancun #AquaCancun #CasasEnCancun #BienesRaicesCancun #CasaConAlberca #InversionInmobiliaria #Plusvalia #RivieraMaya #CasaEnVenta #AltaVidaInmuebles
 
 Primer comentario: ¿Qué te gusta más: la alberca o la terraza con vista al parque? Agenda tu visita: escríbenos "AQUA" al WhatsApp 998 430 9472.
+
+## Fin de semana 5 y 6/12 · piezas extra en horas pico (Metricool)
+| ID | Fecha y hora | Pieza | Redes | Estado |
+|---|---|---|---|---|
+| 455661492 | Sáb 5/12 15:00 | Reel Aqua interior | IG, FB, TikTok, YouTube | PUBLICADO (IG DglGJB-uk1d, TT 7715913843334991156, YT WlEGfKa_pWM) |
+| 455661729 | Sáb 5/12 18:00 | Carrusel de fotos Aqua interior | TikTok | PENDING |
+| 455790958 | Sáb 5/12 20:30 | Historia con el reel interior | IG, FB | PENDING |
+| 455800112 | Dom 6/12 10:00 | Carrusel Aqua interior "Domingo de casa abierta" | IG, FB | PENDING |

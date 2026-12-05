@@ -5,7 +5,7 @@ Este plan se suma al CLAUDE.md y a docs/terminado-contenido.md. Si algo choca, m
 
 ## 1. Cuánto se publica cada día
 
-Desde el 25/11/2026 (aprobado por Jaime): 3 piezas al día en el feed, todas con autorización previa de Jaime. La parrilla de 10 al día (22/11) queda suspendida: el análisis del 24/11 mostró que más volumen con reels de plantilla bajó las vistas por pieza (mediana de 33 en noviembre).
+Desde el 25/11/2026 (aprobado por Jaime): 3 piezas al día en el feed como mínimo. Desde el 05/12/2026 se publican sin esperar autorización (ver regla de Jaime abajo). La parrilla de 10 al día (22/11) queda suspendida: el análisis del 24/11 mostró que más volumen con reels de plantilla bajó las vistas por pieza (mediana de 33 en noviembre).
 
 | Hora (Cancún) | Pieza | Contenido | Redes |
 |---|---|---|---|
@@ -20,7 +20,13 @@ Flujo de autorización (no se negocia):
 0. Las piezas se preparan UN DÍA ANTES y se le mandan a Jaime en horario laboral, antes de las 13:00 de Cancún, nunca a última hora de la noche (Jaime, 04/12/2026). La tarea diaria corre a las 11:37 y prepara el contenido de mañana.
 1. Clau edita y sube cada pieza a Drive, en la carpeta del día en que se publica, como propuesta.
 2. Clau manda a Jaime el video o la imagen de cada pieza directo en el chat para que lo vea antes de subirlo (Jaime, 04/12/2026), además de los enlaces y el texto de cada pieza, con la transcripción de lo que se dice y los precios o datos que se mencionan.
-3. Solo con el visto bueno de Jaime se programa en Metricool. Sin respuesta, no se publica.
+3. Se programa en Metricool con publicación automática sin esperar respuesta. Si Jaime pide un cambio, se aplica a la siguiente pieza.
+
+Regla de Jaime (05/12/2026): "La publicidad, las publicaciones y el contenido no se detienen nunca. Si yo no confirmo, tú tomas decisiones."
+- Lo que ya está programado se publica tal cual: no se mueve ni se cambia.
+- Clau decide y publica sin esperar confirmación; las piezas nuevas van en horas pico libres.
+- Después le reporta a Jaime qué salió, a qué hora, para qué cliente y cómo se mide.
+- Siguen vigentes: sin pauta sin su OK, datos solo de ficha, personas autorizadas, sin teléfono en imágenes, solo el 998 430 9472.
 
 Edición de los reels con persona (lo que funciona según los datos y el manual de videos):
 - La voz de la persona va al frente, con subtítulos grandes generados de la transcripción y revisados.
