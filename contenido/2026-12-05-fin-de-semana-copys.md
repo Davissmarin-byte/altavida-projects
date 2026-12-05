@@ -21,3 +21,7 @@ Primer comentario:
 
 ## Historia · 20:00 · "¿Te ves aquí? Agenda tu recorrido este fin de semana" (IG y FB)
 - Historia_Sabado_1080x1920.jpg, en la carpeta de Drive del 05/12.
+
+## Programado en Metricool (Jaime: "Si, prográmalos", 04/12/2026)
+- Carrusel "24 AÑOS": sáb 05/12 17:30, IG + FB + TikTok (fotos). Id 455025319, PENDING, orgánico.
+- Historia_Sabado: sáb 05/12 20:00, IG + FB historia. Id 455025356, PENDING, orgánico.
