@@ -133,3 +133,24 @@ Decisión (Jaime, 25/11): cada red con su propio texto y a su hora pico; Instagr
 - TikTok: mediana de unas 130 vistas. Tope Arbolada $4.1M (241) y comparativo Jazmines (225). Los carruseles de fotos de Real Aurora con desliza: 8 y 2 vistas.
 - Conclusión: en Instagram, el video real de propiedad o de Jaime retiene el doble que el render. Real Aurora necesita persona real (showroom, recorrido de la zona) para no quedarse en 15 a 25 vistas.
 - Aplicado a mañana (6/12): Aqua sale con fotos reales de la casa y gancho de precio en el primer segundo. El reel de renders de Real Aurora ya estaba aprobado; se mide y, si repite menos de 30 vistas, se propone a Jaime grabar en el showroom con él o con Kenia.
+
+## 05/12/2026 · Mejores horas (Instagram y TikTok, 15/10 al 05/12; mejores horas de Metricool, semana 29/11 al 05/12)
+- Nuestros reels de Instagram (81), mediana de vistas por hora de Cancún: 11–14 h: 42 · 14–17 h: 40 · 17–20 h: 47 · 20–24 h: 64 (6 reels).
+- El fin de semana rinde más que entre semana en Instagram: sábado y domingo 14–17 h, mediana 69; 17–20 h, 58. Entre semana van de 32 a 39.
+- TikTok (98 videos): en todas las horas la mediana va de 150 a 170. En fin de semana la mejor franja es 17–20 h (180).
+- Audiencia en línea según Metricool:
+  - Instagram sábado: 20 h (127), 15 h (126), 12 h (122).
+  - Instagram domingo: 14 h (131), 12 h (127), 17 h (123), 10 h (121).
+  - Facebook sábado y domingo: pico a las 10 h y luego a las 12 h y 18 h.
+  - TikTok sábado y domingo: 10 h, 12 h y 18 h.
+- Picos que ya tuvimos:
+  - Sábado 14/11, 13:55: 380 vistas (persona real).
+  - Sábado 31/10, 12:06: 189.
+  - Viernes 27/11, 12:33: 168.
+  - Miércoles 25/11, 15:06: 166.
+- Conclusión para fin de semana:
+  - 10:00 para Facebook y TikTok.
+  - 12:00 para todas las redes.
+  - 14:00 a 15:00 para Instagram.
+  - 18:00 para TikTok y Facebook.
+  - 20:00 para Instagram (historias y reel de noche).
