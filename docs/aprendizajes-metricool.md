@@ -154,3 +154,10 @@ Decisión (Jaime, 25/11): cada red con su propio texto y a su hora pico; Instagr
   - 14:00 a 15:00 para Instagram.
   - 18:00 para TikTok y Facebook.
   - 20:00 para Instagram (historias y reel de noche).
+
+## 06/12/2026 · Metricool dejó de publicar (límite del plan)
+- El carrusel del domingo 6/12 a las 10:00 (455800112) falló en Instagram y Facebook con "You have reached your Metricool account limit".
+- Causa: el plan gratis de Metricool publica solo 20 posts al mes. Del 1 al 5 de diciembre salieron exactamente 20. Desde la 21, todo lo programado en diciembre falla, en todas las redes.
+- Lo que sigue programado hoy (12:30, 17:30, 19:00, 20:00) fallará igual mientras no cambie el plan.
+- Solución: subir a Starter (unos 25 USD al mes; 20 USD con pago anual), que publica sin límite mensual. Es un gasto: lo decide Jaime.
+- Plan B probado: Windsor.ai tiene conectada la página de Facebook, pero sus acciones de escritura están apagadas; se encienden en Windsor, Settings > API Access.
