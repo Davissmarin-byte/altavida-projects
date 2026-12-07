@@ -249,3 +249,12 @@ Qué cambia:
 - Llamado a la acción: invitar a agendar la cita o la visita al showroom o al departamento muestra ("Agenda tu visita: escríbenos 'PALABRA' al WhatsApp…"). No se ofrece "te mandamos precios o planos": eso no vende.
 - Mercado objetivo más alto: el gancho "deja de pagar renta" sale del contenido de la página. Datos: en Instagram, con láminas, dio 12 vistas y 75% de salto (22/11); en TikTok los ganchos de entrada (Infonavit 502, "dejaste de rentar" 398) atraen a comprador de crédito, no al de ticket alto. Lo que más mueve las vistas es la persona real a cámara (142 a 348 vistas), no el gancho.
 - Ganchos para ticket alto: inversión y plusvalía ("Así se ve una inversión de $X en Cancún"), estilo de vida ("Tu tarde en…"), escasez real ("Frente al lago ya no hay más") y cita ("Te lo enseño en persona").
+
+## 14. Cómo se publica sin Metricool (desde el 07/12/2026)
+- Metricool gratis publica solo 20 posts al mes (se reinicia el día 1). En diciembre ya no publica.
+- Instagram: Clau publica directo con Windsor.ai (cuenta 17841438649282836, @altavidainmuebles). Puede publicar carrusel, reel, historia y comentario, pero en el momento: no se puede programar. La tarea automática publica a la hora del plan.
+- Primer comentario: Windsor necesita el media_id, y el plan gratis no actualiza los datos al momento. Si no sale, Coordinación lo pone a mano desde la app.
+- Facebook: sale solo desde Instagram, con "Compartir entre perfiles" activado en el Centro de cuentas (lo activa Jaime).
+- TikTok: con Higgsfield, Clau deja la publicación lista y alguien del equipo la confirma con un clic. Windsor gratis no alcanza: solo admite 1 cuenta.
+- YouTube Shorts: Metricool gratis, a partir del 1 de enero, hasta 20 al mes.
+- Prueba del 07/12: el carrusel de Aqua interior salió en Instagram (https://instagram.com/p/DgpBpkBikKk) y el primer comentario quedó pendiente.
