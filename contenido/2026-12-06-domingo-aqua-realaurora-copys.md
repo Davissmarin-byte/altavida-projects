@@ -87,3 +87,7 @@ Primer comentario: ¿Qué te gusta más: la alberca o la terraza con vista al pa
 | 455661729 | Sáb 5/12 18:00 | Carrusel de fotos Aqua interior | TikTok | PENDING |
 | 455790958 | Sáb 5/12 20:30 | Historia con el reel interior | IG, FB | PENDING |
 | 455800112 | Dom 6/12 10:00 | Carrusel Aqua interior "Domingo de casa abierta" | IG, FB | PENDING |
+
+## 07/12 · Publicado por Windsor
+- 12:30 Reel Real Aurora (el que falló en Metricool, 455576073): https://instagram.com/p/DgqFEelB4YU (media id 18084493562722473). TikTok listo en Higgsfield para confirmar (sesión ba58a83a, vence 14:36 Cancún).
+- Primer comentario: Windsor lo rechaza porque la cuenta está conectada con Facebook Login; con Instagram Login sí se podría. Lo pone Coordinación a mano.
