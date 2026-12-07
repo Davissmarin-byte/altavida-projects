@@ -161,3 +161,12 @@ Decisión (Jaime, 25/11): cada red con su propio texto y a su hora pico; Instagr
 - Lo que sigue programado hoy (12:30, 17:30, 19:00, 20:00) fallará igual mientras no cambie el plan.
 - Solución: subir a Starter (unos 25 USD al mes; 20 USD con pago anual), que publica sin límite mensual. Es un gasto: lo decide Jaime.
 - Plan B probado: Windsor.ai tiene conectada la página de Facebook, pero sus acciones de escritura están apagadas; se encienden en Windsor, Settings > API Access.
+
+## 07/12/2026 · Reporte del lunes: métricas del 30/11 al 6/12 (Metricool, corte 11:00)
+- Instagram, 12 reels medidos: mediana 51.5 vistas (base 24/11: 33; semana pasada: 37) y salto en 3 s 51.7% (base 69%; semana pasada 58.2%). Envíos: 0.
+- Mejor: "Viernes en Cancún" con Jaime y Kenia (publicado 4/12 22:50): 140 vistas y 37% de salto. Después "Desayuno al aire libre" (86) y los reels con persona del 3/12 (82 y 83).
+- Peores: 18 vistas (5/12 15:05) y 29 a 31 (30/11). Sin persona y con láminas.
+- TikTok, 19 videos: mediana 144 vistas; tope 242 y 229. Envíos: 3 en total.
+- Hoja "Medición · Proyecto Ventas 90 días", pestaña Registro: vacía. Coordinación todavía no anota mensajes ni citas, así que no se puede medir qué pieza trae clientes.
+- Conclusión: la persona real a cámara sigue ganando (140 contra 18 a 31). Ya no hay clips nuevos de Jaime o Kenia; el martes usa el último clip aprobado sin usar (A6, Jaime en el lago) y un clip de estilo de vida (V042).
+- Aplicado al 8/12: Reel 1 con Jaime al inicio (gancho de escasez, lujo, violín), carrusel de entrada (Ombú, precio en la portada) y Reel 2 de estilo de vida con personas.
