@@ -97,3 +97,4 @@ Primer comentario: ¿Qué te gusta más: la alberca o la terraza con vista al pa
 - TikTok: Higgsfield media ff48a82b-5ae1-475a-a0ba-ea596f2cc576, sesión f3dffaf7 (vence 02:28 UTC del 08/12); falta el clic de confirmación del equipo.
 - Primer comentario (pendiente, Coordinación a mano): ¿Roof garden o alberca: qué disfrutarías más? Agenda tu visita: escríbenos "AQUA" al WhatsApp 998 430 9472.
 - 20:00 · Historia en IG con el reel de Aqua (Windsor create_story), media id 18117958223165419.
+- 08/12 07:52 · TikTok: Jaime subió el reel de Aqua a mano, sin texto, desde la cuenta altavidainmuebles4.
