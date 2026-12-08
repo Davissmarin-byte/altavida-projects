@@ -170,3 +170,10 @@ Decisión (Jaime, 25/11): cada red con su propio texto y a su hora pico; Instagr
 - Hoja "Medición · Proyecto Ventas 90 días", pestaña Registro: vacía. Coordinación todavía no anota mensajes ni citas, así que no se puede medir qué pieza trae clientes.
 - Conclusión: la persona real a cámara sigue ganando (140 contra 18 a 31). Ya no hay clips nuevos de Jaime o Kenia; el martes usa el último clip aprobado sin usar (A6, Jaime en el lago) y un clip de estilo de vida (V042).
 - Aplicado al 8/12: Reel 1 con Jaime al inicio (gancho de escasez, lujo, violín), carrusel de entrada (Ombú, precio en la portada) y Reel 2 de estilo de vida con personas.
+
+## 08/12/2026 · Reels de Instagram del 01 al 08/12 (Metricool)
+- Vistas por reel: 21, 36, 43, 43, 47, 51, 68, 70, 87, 98, 109, 160. Mediana 59.5 (base del 24/11: 33). Mejora.
+- Con persona real (Jaime o el equipo a cámara): de 87 a 160 vistas y de 40% a 51% de salto en 3 s.
+- Real Aurora solo con renders (07/12): 21 vistas y 94% de salto. El peor del periodo.
+- Aqua con fotos (reel de láminas): 36 vistas y 58% de salto.
+- Decisión aplicada desde el 09/12: no más reels solo de renders o fotos; los 2 reels del día llevan persona real. Los renders van en el carrusel.
