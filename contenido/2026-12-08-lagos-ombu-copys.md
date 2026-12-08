@@ -60,3 +60,6 @@ Primer comentario:
 Estado de WhatsApp (Reel 1): "Frente al lago ya no hay más. Hoy te enseño esta casa en Lagos del Sol. Si buscas algo así, escríbeme y te agendo un recorrido privado."
 Perfil personal: "24 años vendiendo en Cancún y lo sigo diciendo: frente al lago ya casi no queda. Si estás buscando casa de lujo, te enseño lo que sí está disponible."
 Marketplace (Ombú): Título: "Depa en planta baja, 2 recámaras · Ombú, Cancún". Precio: $3,290,000. Descripción: "2 recámaras, 2 baños, 87 m², planta baja, frente a área verde y listo para estrenar. Te ayudamos con tu crédito hipotecario. Agenda tu visita."
+
+## Publicado 08/12
+- Reel 1 Lagos: el primer intento (12:30) no respondió en 60 s y no apareció en el perfil; segundo intento a las 13:15 (Cancún) confirmado por Windsor, media id 18104319182538957. Revisar en la app que no haya quedado duplicado; si lo hay, borrar el más viejo. Primer comentario: pendiente, lo pone Coordinación.
