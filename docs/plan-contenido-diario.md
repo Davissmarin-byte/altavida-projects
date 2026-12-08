@@ -258,3 +258,7 @@ Qué cambia:
 - TikTok: con Higgsfield, Clau deja la publicación lista y alguien del equipo la confirma con un clic. Windsor gratis no alcanza: solo admite 1 cuenta.
 - YouTube Shorts: Metricool gratis, a partir del 1 de enero, hasta 20 al mes.
 - Prueba del 07/12: el carrusel de Aqua interior salió en Instagram (https://instagram.com/p/DgpBpkBikKk) y el primer comentario quedó pendiente.
+- TikTok automático con Higgsfield Supercomputer (plan Plus: 2 tareas programadas, desde el 08/12/2026). Cada día Clau:
+  - Sube a Higgsfield el Reel 1 como "TT_AAAA-MM-DD_Propiedad.mp4" y el Reel 2 como "TT2_AAAA-MM-DD_Tema.mp4" (media_upload + PUT + media_confirm).
+  - Reescribe el doc de Drive "TikTok · texto del día" (1TNoECGXE9sPcz7XLWt3Orx2623l6hgrlLm8AgvS0ERY) con la descripción de TT y TT2.
+  - Las tareas de Supercomputer (12:30 y 19:00) las crea Jaime una sola vez en higgsfield.ai. Ojo con los créditos de Higgsfield (12.56 el 08/12).
