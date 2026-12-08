@@ -91,3 +91,8 @@ Primer comentario: ¿Qué te gusta más: la alberca o la terraza con vista al pa
 ## 07/12 · Publicado por Windsor
 - 12:30 Reel Real Aurora (el que falló en Metricool, 455576073): https://instagram.com/p/DgqFEelB4YU (media id 18084493562722473). TikTok listo en Higgsfield para confirmar (sesión ba58a83a, vence 14:36 Cancún).
 - Primer comentario: Windsor lo rechaza porque la cuenta está conectada con Facebook Login; con Instagram Login sí se podría. Lo pone Coordinación a mano.
+
+## 07/12 · 19:00 · Reel Aqua Lote 8 publicado por Windsor
+- Instagram: https://instagram.com/p/DgqtrQYyZ8k (media id 18118607410852360). Facebook sale por "Compartir entre perfiles".
+- TikTok: Higgsfield media ff48a82b-5ae1-475a-a0ba-ea596f2cc576, sesión f3dffaf7 (vence 02:28 UTC del 08/12); falta el clic de confirmación del equipo.
+- Primer comentario (pendiente, Coordinación a mano): ¿Roof garden o alberca: qué disfrutarías más? Agenda tu visita: escríbenos "AQUA" al WhatsApp 998 430 9472.
