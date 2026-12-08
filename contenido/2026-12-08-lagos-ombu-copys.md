@@ -63,3 +63,4 @@ Marketplace (Ombú): Título: "Depa en planta baja, 2 recámaras · Ombú, Canc�
 
 ## Publicado 08/12
 - Reel 1 Lagos: el primer intento (12:30) no respondió en 60 s y no apareció en el perfil; segundo intento a las 13:15 (Cancún) confirmado por Windsor, media id 18104319182538957. Revisar en la app que no haya quedado duplicado; si lo hay, borrar el más viejo. Primer comentario: pendiente, lo pone Coordinación.
+- Carrusel Ombú: publicado 17:30 (Cancún), media id 18001148454101069. Primer comentario pendiente (Coordinación).
