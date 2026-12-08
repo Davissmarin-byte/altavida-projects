@@ -52,7 +52,7 @@ Edición de los reels con persona (lo que funciona según los datos y el manual 
 | Propiedad | Precio | Estado en contenido |
 |---|---|---|
 | Aurora Towers PH3, Torre Sol | $14,000,000 | Publicado 14 y 15/11; reel 22/11 con el video de vistas del desarrollador. Faltan fotos del interior |
-| Lagos del Sol, frente al lago | $23,900,000 | Reel 21/11 (atardecer y lago). El reel del clóset quedó en borrador para el 27/11 |
+| Lagos del Sol, frente al lago | $23,900,000 (Jaime confirmó el 08/12/2026 que sigue en "23 millones") | Reel 21/11 (atardecer y lago). El reel del clóset quedó en borrador para el 27/11 |
 | Ombú | $3,290,000 | Carrusel y reel 22/11 ("Mándaselo a quien sigue pagando renta") |
 | Residencial Río | $6,750,000 | Publicado 13/11. Falta ficha (recámaras, baños, m²) |
 | Kiara, Aqua Residencial | $4,000,000 | Publicado 10/11 |
@@ -151,7 +151,6 @@ Regla: o el video tiene buena calidad de origen, o no se usa. Se revisa antes de
 - Ficha de Ombú $3,290,000: recámaras, baños y m².
 - Ficha de Río: recámaras, baños y m².
 - Fotos del interior del PH3 de menos de 6 MB.
-- Confirmar que el precio de Lagos frente al lago sigue en $23,900,000.
 - Que Coordinación marque la casa de Aqua ("Fuente Diana") como no disponible en INVENTARIO LISTINGS.
 - Lista de precios y disponibilidad de Velmari Grand Living (la carpeta de inventario del desarrollador no tiene archivos visibles para Clau).
 - Lista de precios de CUORE Cumbres.
