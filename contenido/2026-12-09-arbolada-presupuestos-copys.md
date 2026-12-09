@@ -70,4 +70,4 @@ Marketplace (Arbolada): Título: "Casa 3 recámaras con mármol · Arbolada, Can
 
 ## Publicado 09/12
 - Reel 1 Arbolada: salió en Instagram a las 12:30 de Cancún, media 18136358008818457. El primer comentario quedó pendiente porque Windsor necesita Instagram Login; lo pone Coordinación a mano.
-- Carrusel "¿Qué te compra $2M, $4M o $7.6M?": salió en Instagram a las 16:30 de Cancún (tarea de las 17:30 disparada a las 22:30 UTC), media 18473708875191576. Primer comentario rechazado por Windsor (falta Instagram Login): lo pone Jaime a mano.
+- Carrusel "¿Qué te compra $2M, $4M o $7.6M?": salió en Instagram a las 17:30 de Cancún, media 18473708875191576. Primer comentario rechazado por Windsor (falta Instagram Login): lo pone Jaime a mano.
