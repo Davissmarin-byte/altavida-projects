@@ -67,3 +67,6 @@ Primer comentario:
 Estado de WhatsApp (Reel 1): "Así es la cocina de esta casa en Arbolada, $4,100,000. Barra, doble tarja y desayunador. Si te late, te la enseño esta semana."
 Perfil personal: "Me preguntan mucho qué alcanza con $2M, $4M o $7.6M en Cancún. Hoy tengo una opción real para cada presupuesto. Escríbeme y te las enseño el mismo día."
 Marketplace (Arbolada): Título: "Casa 3 recámaras con mármol · Arbolada, Cancún". Precio: $4,100,000. Descripción: "3 recámaras, 3 baños, cuarto de lavado, cochera para 2 autos, 150 a 153 m² de construcción. Piso de mármol, cubierta de granito, clósets y vestidor de parota. Apartado $50,000. Agenda tu visita."
+
+## Publicado 09/12
+- Reel 1 Arbolada: salió en Instagram a las 12:30 de Cancún, media 18136358008818457. El primer comentario quedó pendiente porque Windsor necesita Instagram Login; lo pone Coordinación a mano.
