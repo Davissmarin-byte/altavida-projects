@@ -177,3 +177,16 @@ Decisión (Jaime, 25/11): cada red con su propio texto y a su hora pico; Instagr
 - Real Aurora solo con renders (07/12): 21 vistas y 94% de salto. El peor del periodo.
 - Aqua con fotos (reel de láminas): 36 vistas y 58% de salto.
 - Decisión aplicada desde el 09/12: no más reels solo de renders o fotos; los 2 reels del día llevan persona real. Los renders van en el carrusel.
+
+## 09/12/2026 · Reporte del miércoles (13 reels de Instagram del 02 al 09/12)
+- Mediana: 51 vistas, contra la base del 24/11 de 33 (+55%).
+- Salto en los primeros 3 s: mediana de 56.3%, contra 69% en la base.
+- Mejores reels: 168 vistas (05/12), 115 y 100.
+- Mejor retención: el reel del restaurante con Jaime y equipo (V042), con 42.9% de salto.
+- Peor: los renders de Real Aurora (07/12), con 22 vistas y 94.4% de salto. Los renders solos no retienen; si se usan, van dentro de un reel con persona.
+- El reel de Lagos se publicó dos veces el 08/12 por un reintento de Windsor después del timeout. Sacaron 20 y 21 vistas: el duplicado partió el alcance.
+  - Regla: después de un timeout nunca se reintenta. Se verifica en Metricool (IGRE02) a los 30 min.
+- Qué se aplica el 10/12:
+  - Los 2 reels son de Jaime a cámara con voz, subtítulos grandes y gancho en pantalla en los primeros 2 s.
+  - Sin reels de láminas.
+  - El carrusel es de valor y lleva a Jaime en la portada.
