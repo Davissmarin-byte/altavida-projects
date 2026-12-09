@@ -30,7 +30,8 @@ Primer comentario:
 
 ## Carrusel · 17:30 · "En Cancún, hoy el vendedor SÍ negocia" (6 láminas)
 Imágenes, en orden:
-- https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/9195c458-30a8-4375-9706-e9e421c5e606.jpg
+- https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/30f3f729-ba60-404d-a815-42f0b039c70a.jpg
+  (lámina 1 v2, 09/12: Jaime con los ojos abiertos, a pedido de Jaime. v1 sigue en Drive)
 - https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/ab113552-d6d9-419d-b47d-3bcbc7233ff3.jpg
 - https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/0530ef6f-0765-4f42-aad3-f9fed47512c1.jpg
 - https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/f23e4aeb-f549-46ff-84f8-12ebd0ced853.jpg
