@@ -268,4 +268,8 @@ Qué cambia:
 - Regla de Jaime (09/12/2026, noche): "no me da tiempo de pegar comentarios ni de subir a TikTok". A Jaime no se le pasan tareas manuales de publicación.
   - Primer comentario: mientras Windsor no tenga Instagram Login, la pregunta y la palabra clave van en la descripción (primera línea después del gancho). No se le pide a Jaime pegar comentarios.
   - TikTok: no se le pide a Jaime subir a mano. Queda pendiente de su decisión: herramienta de pago que publique sola o pausar TikTok.
-- Solución elegida (10/12/2026): Metricool Starter. Publica solo en Instagram, Facebook, TikTok y YouTube sin límite de 20 al mes, y pone el primer comentario automático (firstCommentText). Precio según metricool.com/pricing (10/12/2026): US$25 al mes pagando mes a mes, o US$20 al mes pagando el año (US$240). Se paga en app.metricool.com/user-settings/plan con la cuenta de la marca 7243465. Lo paga Jaime; en cuanto se active, Clau programa todo en Metricool (incluida la recuperación de TikTok del 06 al 09/12) y deja Windsor como respaldo.
+- Sin presupuesto para plataformas (Jaime, 10/12/2026): no se paga ninguna herramienta ni IA nueva hasta que entre una venta o una renta. Metricool Starter (US$25/mes) queda descartado por ahora.
+  - Instagram: sigue saliendo con Windsor gratis; la pregunta del primer comentario va en la descripción.
+  - Facebook: sale desde Instagram con "Compartir entre perfiles".
+  - TikTok y YouTube: del 10 al 31/12 no hay forma gratis de publicarlos solos (propuesta a Jaime de pausarlos, pendiente de su OK). Desde el 01/01/2027, los 20 posts gratis de Metricool se usan solo en TikTok (16) y YouTube Shorts (4); Instagram sigue por Windsor.
+  - Prioridad del contenido: lo que puede cerrar rápido (producto de 2 a 4 millones, reventas y rentas).
