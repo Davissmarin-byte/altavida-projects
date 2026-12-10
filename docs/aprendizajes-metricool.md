@@ -190,3 +190,9 @@ Decisión (Jaime, 25/11): cada red con su propio texto y a su hora pico; Instagr
   - Los 2 reels son de Jaime a cámara con voz, subtítulos grandes y gancho en pantalla en los primeros 2 s.
   - Sin reels de láminas.
   - El carrusel es de valor y lleva a Jaime en la portada.
+
+## 10/12/2026 · Qué se aplica el 11/12
+- Hoy no tocaba reporte. La analítica del 10/12 todavía no se puede medir: las piezas salen a las 12:30.
+- Se mantiene lo que dicen los datos del 09/12: los 2 reels con Jaime a cámara y sin reels de láminas.
+- Nuevo por decisión de Jaime (sin presupuesto, urge vender): el carrusel se enfoca en el rango que más se vende, de $2M a $4M, con 4 opciones con precio de lista. Llevan la palabra clave "2A4" para medir mensajes.
+- Riesgo: es el tercer día seguido con el mismo video de Jaime en la oficina. Hacen falta clips nuevos de Jaime o Kenia para la semana que viene.
