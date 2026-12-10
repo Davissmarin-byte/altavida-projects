@@ -91,3 +91,6 @@ Texto en primera persona, Kenia y Gaby:
 Si tienes tiempo buscando casa en Cancún, este es buen momento para negociar. Yo te acompaño en el recorrido y en tu oferta. Escríbeme y agendamos.
 
 Marketplace: hoy no se publica anuncio nuevo, porque las piezas son de marca y no traen precio de ficha. Siguen vigentes los anuncios de Arbolada ($4,100,000) y de Ombú.
+
+## Publicado
+- Reel 1: salió en Instagram el 10/12 a las 12:30 con Windsor (media 18116478422182935). La pregunta del primer comentario va en la descripción. TikTok, en pausa hasta que Jaime decida.
