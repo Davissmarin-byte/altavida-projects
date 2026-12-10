@@ -21,11 +21,12 @@ Copy:
 ¿Tienes más de $15 millones para invertir y en tu ciudad ya no encuentras qué comprar? 🏙️➡️🌴
 En Cancún sí hay producto de lujo: casas frente al lago, residenciales con seguridad y amenidades de primer mundo, y zonas con plusvalía.
 24 años viviendo y vendiendo en Cancún. Te lo enseñamos en persona.
+¿Desde qué ciudad nos ves? 👇
 📲 Agenda tu visita: escríbenos "PATRIMONIO" al WhatsApp 998 430 9472
 @altavidainmuebles @jamesdavid_marin @kenrossell @kenia.acosta_altavida @coordinacionventas.altavida @gaby.altavida @julie.altavida
 #Cancun #BienesRaicesCancun #CasasDeLujo #InvertirEnCancun #LujoCancun #RivieraMaya #Patrimonio #CancunRealEstate #InversionInmobiliaria #AltaVidaInmuebles
 
-Primer comentario:
+Primer comentario (ya va en la descripción; solo si Windsor lo permite):
 ¿Desde qué ciudad nos ves? 👇 Escríbenos "PATRIMONIO" al WhatsApp 998 430 9472 y agendamos tu recorrido.
 
 ## Carrusel · 17:30 · "En Cancún, hoy el vendedor SÍ negocia" (6 láminas)
@@ -46,11 +47,12 @@ Datos:
 Copy:
 Hace 2 o 3 años, muchos vendedores solo negociaban 100 o 150 mil. Hoy en Cancún, sobre todo en el rango alto, están dispuestos a negociar más y a escuchar ofertas. 🤝
 Si ya tienes tu forma de pago, este es el momento de llegar con una oferta seria, bien armada y con asesor.
+¿Comprarías de contado o con crédito? 👇
 📲 Agenda tu cita: escríbenos "NEGOCIA" al WhatsApp 998 430 9472
 @altavidainmuebles @jamesdavid_marin @kenrossell @kenia.acosta_altavida @coordinacionventas.altavida @gaby.altavida @julie.altavida
 #Cancun #BienesRaicesCancun #ComprarCasa #InvertirEnCancun #CasasEnVentaCancun #CasasDeLujo #RivieraMaya #AsesorInmobiliario #CancunRealEstate #AltaVidaInmuebles
 
-Primer comentario:
+Primer comentario (ya va en la descripción; solo si Windsor lo permite):
 ¿Comprarías de contado o con crédito? 👇 Escríbenos "NEGOCIA" al WhatsApp 998 430 9472 y te ayudamos a armar tu oferta.
 
 ## Reel 2 · 19:00 · "¿Comprar en Cancún hoy? El vendedor SÍ negocia" (32.6 s)
@@ -66,11 +68,12 @@ Copy:
 ¿Esperando el momento para comprar en Cancún? Este es. ⏳
 Jaime lo ve todos los días: el vendedor de casas de alto valor hoy sí escucha ofertas, algo que hace 2 o 3 años casi no pasaba.
 Te ayudamos a armar una oferta seria y a negociar con datos.
+¿Qué tipo de casa buscas en Cancún? 👇
 📲 Agenda tu visita: escríbenos "OFERTA" al WhatsApp 998 430 9472
 @altavidainmuebles @jamesdavid_marin @kenrossell @kenia.acosta_altavida @coordinacionventas.altavida @gaby.altavida @julie.altavida
 #Cancun #BienesRaicesCancun #InvertirEnCancun #CasasDeLujo #MercadoInmobiliario #ComprarCasa #RivieraMaya #CancunRealEstate #AsesorInmobiliario #AltaVidaInmuebles
 
-Primer comentario:
+Primer comentario (ya va en la descripción; solo si Windsor lo permite):
 ¿Qué tipo de casa buscas en Cancún? 👇 Escríbenos "OFERTA" al WhatsApp 998 430 9472 y agendamos.
 
 ## Historia · 20:00
