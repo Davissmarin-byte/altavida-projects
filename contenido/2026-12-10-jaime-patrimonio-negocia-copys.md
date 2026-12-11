@@ -94,3 +94,5 @@ Marketplace: hoy no se publica anuncio nuevo, porque las piezas son de marca y n
 
 ## Publicado
 - Reel 1: salió en Instagram el 10/12 a las 12:30 con Windsor (media 18116478422182935). La pregunta del primer comentario va en la descripción. TikTok, en pausa hasta que Jaime decida.
+- Reel 2: salió en Instagram el 10/12 a las 19:19 con Windsor (media 18096719129196538).
+- Carrusel: no salió a las 17:30 (el aviso se perdió al reiniciarse la sesión). Salió el 10/12 a las 19:20 con Windsor (media 18085304948380831).
