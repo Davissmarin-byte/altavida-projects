@@ -89,3 +89,7 @@ La pregunta no es solo cuánto cuesta tu ciudad, sino dónde más tiene sentido 
 6. Drive con sha256 verificado: sí para las imágenes. Los reels están en Higgsfield, porque pesan más de lo que admite el conector.
 7. Programado: no se usa Metricool (no tiene cupo en diciembre). Se publica en Instagram con Windsor a la hora del plan, y Facebook sale desde Instagram. TikTok y YouTube quedan en pausa hasta que Jaime decida.
 8. Cliente, resultado y medición por pieza: sí.
+
+## Publicado
+- Reel 1: salió en Instagram el 11/12 a las 13:14 con Windsor (respondió con timeout, pero quedó publicado una sola vez; no se reintentó).
+- Carrusel, Reel 2 e historia del 11/12: cancelados por Jaime el 11/12 (nueva estrategia de 3 piezas por semana). Siguen guardados en Drive.
