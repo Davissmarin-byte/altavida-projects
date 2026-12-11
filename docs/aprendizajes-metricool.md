@@ -196,3 +196,10 @@ Decisión (Jaime, 25/11): cada red con su propio texto y a su hora pico; Instagr
 - Se mantiene lo que dicen los datos del 09/12: los 2 reels con Jaime a cámara y sin reels de láminas.
 - Nuevo por decisión de Jaime (sin presupuesto, urge vender): el carrusel se enfoca en el rango que más se vende, de $2M a $4M, con 4 opciones con precio de lista. Llevan la palabra clave "2A4" para medir mensajes.
 - Riesgo: es el tercer día seguido con el mismo video de Jaime en la oficina. Hacen falta clips nuevos de Jaime o Kenia para la semana que viene.
+
+## 11/12/2026 · Reels de Instagram del 05 al 11/12 (Metricool, 12 reels)
+- Mediana de vistas: 56 (base del 24/11: 33). Mediana de salto en 3 s: 63.7% (base: 69%). Ambas mejoran.
+- Mejores: reel del 04/12 en la noche (172 vistas, 41% de salto) y Reel 2 del 10/12, "El vendedor SÍ negocia", con Jaime a cámara (151 vistas en menos de 17 h).
+- Peores: Reel 1 del 10/12, "¿Inviertes más de $15M en CDMX?" (29 vistas, 75% de salto), y el del 07/12 (22 vistas, 94% de salto).
+- Conclusión: funciona Jaime a cámara con un ángulo de "momento de comprar" cercano al comprador. El gancho de inversionista de otra ciudad con ticket muy alto no retiene. Esto respalda el cambio de Jaime del 11/12: vender y rentar, con el ángulo de familias de vacaciones en diciembre.
+- Envíos casi en cero (de 0 a 2 por reel): falta un llamado claro a reenviar.
