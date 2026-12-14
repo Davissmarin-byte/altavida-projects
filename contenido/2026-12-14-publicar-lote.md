@@ -13,7 +13,7 @@ Imágenes, en orden:
 Copy:
 📍 Terraquia, Av. Huayacán · Depa en planta baja, nuevo y listo para estrenar.
 Es el único en planta baja a este precio dentro de Ombú. 🏡
-💰 $2,899,000
+💰 $2,897,000
 🛏️ 2 recámaras · 2 baños · 87 m² · frente a área verde
 🌿 Terraza con pérgola, camastros, iluminación de noche y 2 cajones
 🏊 Residencial con 4 albercas, asadores y gran extensión de áreas verdes
@@ -33,7 +33,7 @@ Imágenes, en orden:
 Copy:
 📍 Terraquia, Av. Huayacán · En la zona, el dueño que revende no baja precio. Ombú sí bajó.
 Planta baja, nuevo para estrenar, con terraza con pérgola y 2 cajones, en un residencial con 4 albercas.
-💰 $2,899,000
+💰 $2,897,000
 Para vivir en Cancún y construir patrimonio, no para especular.
 ¿Te lo enseño en persona esta semana? 👇
 📲 Escribe "OMBÚ2" al WhatsApp 998 430 9472

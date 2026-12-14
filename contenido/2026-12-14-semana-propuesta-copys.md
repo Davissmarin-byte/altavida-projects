@@ -45,7 +45,7 @@ Mándaselo a quien tenga una propiedad vacía.
 
 ---
 # LOTE v3 (13/12, noche) · Reemplaza las piezas de arriba del lunes y el viernes. Sprint Ombú.
-Fuente de datos: estrategia v3 de Jaime (13/12). Precio $2,899,000. Terraquia, Av. Huayacán. 2 cajones. Amenidades según la v3.
+Fuente de datos: estrategia v3 de Jaime (13/12). Precio $2,897,000. Terraquia, Av. Huayacán. 2 cajones. Amenidades según la v3.
 Errores registrados del video de Ombú: FALTA — PEDIR A JAIME, DRIVE DAVID MARIN (no los encontré ni en Drive ni en el repositorio).
 Fotos: las mismas 6 reales de siempre.
 - FALTA — PEDIR A JAIME, DRIVE DAVID MARIN: terraza con pérgola, albercas, áreas verdes, iluminación de noche y cajones.
@@ -58,7 +58,7 @@ Fotos: las mismas 6 reales de siempre.
 Copy:
 📍 Terraquia, Av. Huayacán · Depa en planta baja, nuevo y listo para estrenar.
 Es el único en planta baja a este precio dentro de Ombú. 🏡
-💰 $2,899,000
+💰 $2,897,000
 🛏️ 2 recámaras · 2 baños · 87 m² · frente a área verde
 🌿 Terraza con pérgola, camastros, iluminación de noche y 2 cajones
 🏊 Residencial con 4 albercas, asadores y gran extensión de áreas verdes
@@ -73,7 +73,7 @@ Es el único en planta baja a este precio dentro de Ombú. 🏡
 Copy:
 📍 Terraquia, Av. Huayacán · En la zona, el dueño que revende no baja precio. Ombú sí bajó.
 Planta baja, nuevo para estrenar, con terraza con pérgola y 2 cajones, en un residencial con 4 albercas.
-💰 $2,899,000
+💰 $2,897,000
 💳 Mensualidad: [POR CONFIRMAR — JAIME]
 Para vivir en Cancún y construir patrimonio, no para especular.
 ¿Te lo enseño en persona esta semana? 👇
@@ -87,5 +87,5 @@ Para vivir en Cancún y construir patrimonio, no para especular.
 
 ## Marketplace · texto listo (lo actualiza el equipo)
 Título: Depa en planta baja, nuevo · Terraquia, Av. Huayacán, Cancún
-Precio: $2,899,000
+Precio: $2,897,000
 Descripción: 2 recámaras, 2 baños, 87 m², frente a área verde. Terraza con pérgola, camastros, iluminación de noche y 2 cajones. Residencial con 4 albercas, asadores y áreas verdes. El único en planta baja a este precio dentro de Ombú. Agenda tu visita.

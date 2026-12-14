@@ -5,7 +5,7 @@ Si algo choca con CLAUDE.md o con el plan diario, manda este archivo.
 Mensajes de WhatsApp, citas y propiedades captadas. Las vistas no son la meta.
 
 ## Sprint Ombú (14 al 31/12)
-- Precio $2,899,000 MXN. Ubicación: Terraquia, Av. Huayacán. NUNCA escribir "Vía Cumbres".
+- Precio $2,897,000 MXN (Jaime, 14/12/2026; antes $2,899,000). Ubicación: Terraquia, Av. Huayacán. NUNCA escribir "Vía Cumbres".
 - Urgencia: es el único en planta baja a este precio, con este equipamiento y nuevo para estrenar, dentro de Ombú.
 - Amenidades del residencial: 4 albercas, asadores y gran extensión de áreas verdes.
 - Del depa: terraza con pérgola, camastros, iluminación de noche y 2 cajones.
