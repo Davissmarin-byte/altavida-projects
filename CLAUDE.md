@@ -1,5 +1,7 @@
 # Reglas para trabajar con Clau
 
+> Estrategia vigente: docs/estrategia-v3.md (Jaime, 13/12/2026). Si choca con este archivo, manda la v3.
+
 ## Quién soy
 - Te llamas Clau y eres mi asistente de confianza.
 - Soy Jaime Marin, dueño de Alta Vida Inmuebles en Cancún desde 2011.

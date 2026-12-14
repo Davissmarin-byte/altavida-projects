@@ -42,3 +42,50 @@ Mándaselo a quien tenga una propiedad vacía.
 ## Viernes 18/12 · Pendiente: depende de las 2 propiedades foco que elija Jaime
 - Idea: reel de Jaime a cámara, "¿Estás de vacaciones en Cancún? Agenda tu visita mientras estás aquí", con la propiedad foco 2.
 - Falta: el nombre de la propiedad, su ficha y un clip nuevo de Jaime (vertical, de 20 a 30 s).
+
+---
+# LOTE v3 (13/12, noche) · Reemplaza las piezas de arriba del lunes y el viernes. Sprint Ombú.
+Fuente de datos: estrategia v3 de Jaime (13/12). Precio $2,899,000. Terraquia, Av. Huayacán. 2 cajones. Amenidades según la v3.
+Errores registrados del video de Ombú: FALTA — PEDIR A JAIME, DRIVE DAVID MARIN (no los encontré ni en Drive ni en el repositorio).
+Fotos: las mismas 6 reales de siempre.
+- FALTA — PEDIR A JAIME, DRIVE DAVID MARIN: terraza con pérgola, albercas, áreas verdes, iluminación de noche y cajones.
+
+## Historia · 13/12, 19:45 · PUBLICADA (autorizada en la v3)
+- Gancho: "Ombú bajó de precio · Escribe OMBÚ por WhatsApp y te mandamos el precio". Sin precio.
+- Instagram, media 18107205563377468. Drive: v3_Historia_Ombu.jpg.
+
+## Lunes 14/12 · Carrusel OMBÚ1 · @altavidainmuebles en colaboración con @jamesdavid_marin (7 láminas)
+Copy:
+📍 Terraquia, Av. Huayacán · Depa en planta baja, nuevo y listo para estrenar.
+Es el único en planta baja a este precio dentro de Ombú. 🏡
+💰 $2,899,000
+🛏️ 2 recámaras · 2 baños · 87 m² · frente a área verde
+🌿 Terraza con pérgola, camastros, iluminación de noche y 2 cajones
+🏊 Residencial con 4 albercas, asadores y gran extensión de áreas verdes
+💳 Mensualidad: [POR CONFIRMAR — JAIME]. Sale sin mensualidad si no hay datos.
+¿Lo quieres para vivir o para rentar? 👇
+📲 Agenda tu visita: escribe "OMBÚ1" al WhatsApp 998 430 9472
+@altavidainmuebles @jamesdavid_marin @kenrossell @kenia.acosta_altavida @coordinacionventas.altavida @gaby.altavida @julie.altavida
+#Cancun #DepartamentoEnVenta #BienesRaicesCancun #InmueblesCancun #VivirEnCancun #PrimeraVivienda #CreditoHipotecario #Patrimonio #AltaVidaInmuebles
+
+## Martes 15/12 · Carrusel OMBÚ2 · @jamesdavid_marin (ángulo de mercado, 5 láminas)
+- Portada: Jaime (fotograma del video DJI de la carpeta "Aprobado para publicar"). No sale nadie más.
+Copy:
+📍 Terraquia, Av. Huayacán · En la zona, el dueño que revende no baja precio. Ombú sí bajó.
+Planta baja, nuevo para estrenar, con terraza con pérgola y 2 cajones, en un residencial con 4 albercas.
+💰 $2,899,000
+💳 Mensualidad: [POR CONFIRMAR — JAIME]
+Para vivir en Cancún y construir patrimonio, no para especular.
+¿Te lo enseño en persona esta semana? 👇
+📲 Escribe "OMBÚ2" al WhatsApp 998 430 9472
+@altavidainmuebles @jamesdavid_marin @kenrossell @kenia.acosta_altavida @coordinacionventas.altavida @gaby.altavida @julie.altavida
+#Cancun #VivirEnCancun #BienesRaicesCancun #DepartamentoEnVenta #InmueblesCancun #Patrimonio #InversionInmobiliaria #AltaVidaInmuebles
+
+## Miércoles 16/12 · Carrusel RENTAR (captación de dueños) · @coordinacionventas.altavida y @altavidainmuebles
+- Es la pieza de arriba (Mie16_Renta). Palabra clave: "RENTAR".
+- Ombú del día: historia sin precio, con la palabra clave OMBÚ3.
+
+## Marketplace · texto listo (lo actualiza el equipo)
+Título: Depa en planta baja, nuevo · Terraquia, Av. Huayacán, Cancún
+Precio: $2,899,000
+Descripción: 2 recámaras, 2 baños, 87 m², frente a área verde. Terraza con pérgola, camastros, iluminación de noche y 2 cajones. Residencial con 4 albercas, asadores y áreas verdes. El único en planta baja a este precio dentro de Ombú. Agenda tu visita.

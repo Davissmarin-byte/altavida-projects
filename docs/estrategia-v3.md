@@ -1,0 +1,68 @@
+# Estrategia Alta Vida v3 (Jaime, 13/12/2026). Reemplaza la v2 del 11/12.
+Si algo choca con CLAUDE.md o con el plan diario, manda este archivo.
+
+## Objetivo
+Mensajes de WhatsApp, citas y propiedades captadas. Las vistas no son la meta.
+
+## Sprint Ombú (14 al 31/12)
+- Precio $2,899,000 MXN. Ubicación: Terraquia, Av. Huayacán. NUNCA escribir "Vía Cumbres".
+- Urgencia: es el único en planta baja a este precio, con este equipamiento y nuevo para estrenar, dentro de Ombú.
+- Amenidades del residencial: 4 albercas, asadores y gran extensión de áreas verdes.
+- Del depa: terraza con pérgola, camastros, iluminación de noche y 2 cajones.
+- Se mantienen de la ficha: 2 recámaras, 2 baños, 87 m², planta baja, frente a área verde.
+- Ángulo: los dueños que revenden en la zona no bajan precio; Ombú sí. Sin nombrar a la competencia.
+- Ombú sale todos los días en al menos una cuenta, con un ángulo distinto. Se suspende la regla de no repetir propiedad.
+- Dónde va el precio:
+  - En el texto de la publicación, o se da por mensaje.
+  - Nunca en el video.
+  - En historias no va el precio; el gancho es "bajó de precio, escribe OMBÚ".
+- Palabra clave única por pieza: OMBÚ1, OMBÚ2… al 998 430 9472.
+- Mensualidad: solo con enganche, plazo y tasa reales. Si falta un dato, va [POR CONFIRMAR — JAIME] y la pieza sale sin mensualidad.
+- IA (Higgsfield, voz de Remi): antes de gastar, decirle a Jaime cuántos créditos quedan y cuánto cuesta cada pieza.
+- Precio en Marketplace: lo actualiza el equipo; Clau deja el texto listo.
+
+## Prospección no invasiva
+- Prohibido escribir en frío a la base 2021-2023 o hacer envíos masivos a números no verificados.
+- Difusión solo por listas de WhatsApp Business.
+- Kommo está desactivado.
+
+## Público real
+- CDMX y Guadalajara (varios médicos), tabasqueños que viven en Cancún y, en menor medida, Monterrey.
+- Red local de Jaime.
+- Mensaje: vivir en Cancún y construir patrimonio, no especular.
+
+## Cuentas (una pieza madre al día, adaptada a cada cuenta)
+- @jamesdavid_marin: autoridad, día a día, deporte, zonas y obra.
+- @altavidainmuebles: inventario, captación de dueños y vitrina. En colaboración con Jaime y siempre cierra con pregunta.
+- @kenia.acosta_altavida: crédito, Infonavit, escrituración y trámites. Lo aprueba Jaime.
+- @coordinacionventas.altavida: disponibilidad, rentas, captación de dueños e historias diarias. Por ahora la maneja Jaime.
+- Facebook y TikTok: la misma pieza, adaptada.
+
+## Rotación semanal (después del sprint)
+- Lunes: informativo.
+- Martes: propiedad con recorrido.
+- Miércoles: zona u obra.
+- Jueves: renta o captación.
+- Viernes y sábado: venta fuerte.
+- Domingo: personal, con cierre suave.
+
+## Pauta
+- Nada sin autorización escrita de Jaime con monto.
+- Fase 1 (5 días, gente que ya interactuó, objetivo conversaciones de WhatsApp) se arma en pausa.
+- Fase 2 (CDMX, GDL, Villahermosa) solo si la fase 1 trae conversaciones reales.
+
+## Aprobación
+- Historias: Clau las publica sin consultar.
+- Feed y piezas con IA: lote de aprobación domingo y miércoles.
+
+## Material y personas
+- Si falta material: "FALTA — PEDIR A JAIME, DRIVE DAVID MARIN".
+- Cualquier persona que no sea Jaime: "PERSONA POR REVISAR — ROMO". Romo es el asistente de IA de Jaime en Meta.
+- Jacky y Nayeli no salen en contenido nuevo.
+- Logo como marca de agua translúcida. Sin escenas repetidas.
+- Nunca inventar cifras, precios, disponibilidad ni fechas.
+
+## Reporte
+- Solo los viernes cuando Jaime lo pida, o al ver números atípicos.
+- Incluye mensajes por palabra clave, citas y propiedades captadas.
+- Si una pieza no trae mensajes en 2 semanas, se cambia el ángulo; no se sube el volumen.
