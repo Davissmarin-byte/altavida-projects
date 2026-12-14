@@ -38,3 +38,11 @@ Reclutamiento: V031, V126, V132, V149, V164.
 - APTO: los otros 150 (1080p a 4K).
 - V133 (garden) quedó fuera por calidad: sus 7 publicaciones del 25/11 se pasaron a borrador. Hace falta el video original del desarrollador.
 - V074 (Kenia, Ombú) es REVISAR: se revisó el fotograma a 1080x1920 y se ve nítido; sigue programado el 26/11.
+
+## 14/12/2026 · V029 (IMG_4782, club de playa) editado
+- Jaime tachó en rojo a una persona en el tramo de 17 a 22 s.
+- Se quitó el tramo de 16.5 a 22.5 s. El resto queda aprobado ("todo lo demás está bien").
+- Versión utilizable: V029_sin_persona_v1, 1080x1920 y 20.1 s.
+- Descarga directa: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/ecb51743-3048-498d-915e-c6f3e1da8f14.mp4
+- No usar el V029 original.
+- V017, V024, V035, V036, V040, CV1 y CV2: siguen esperando la respuesta de Jaime.
