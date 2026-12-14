@@ -1,4 +1,4 @@
-# Estrategia Alta Vida v3 (Jaime, 13/12/2026). Reemplaza la v2 del 11/12.
+# Estrategia Alta Vida v3.1 (Jaime, 13/12/2026). Reemplaza todas las versiones anteriores.
 Si algo choca con CLAUDE.md o con el plan diario, manda este archivo.
 
 ## Objetivo
@@ -57,8 +57,9 @@ Mensajes de WhatsApp, citas y propiedades captadas. Las vistas no son la meta.
 
 ## Material y personas
 - Si falta material: "FALTA — PEDIR A JAIME, DRIVE DAVID MARIN".
-- Cualquier persona que no sea Jaime: "PERSONA POR REVISAR — ROMO". Romo es el asistente de IA de Jaime en Meta.
-- Jacky y Nayeli no salen en contenido nuevo.
+- La ÚNICA persona que no puede salir en contenido nuevo es Jacky (Jacqueline Yepez). Todos los demás sí pueden salir, incluida Nayeli (v3.1).
+- Si hay duda de quién aparece: "PERSONA POR REVISAR — ROMO". Romo es el asistente de IA de Jaime en Meta.
+- Clau no reconoce caras: un video con personas que no puede identificar va marcado ROMO.
 - Logo como marca de agua translúcida. Sin escenas repetidas.
 - Nunca inventar cifras, precios, disponibilidad ni fechas.
 

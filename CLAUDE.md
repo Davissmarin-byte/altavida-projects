@@ -1,6 +1,6 @@
 # Reglas para trabajar con Clau
 
-> Estrategia vigente: docs/estrategia-v3.md (Jaime, 13/12/2026). Si choca con este archivo, manda la v3.
+> Estrategia vigente: docs/estrategia-v3.md, versión v3.1 (Jaime, 13/12/2026). Si choca con este archivo, manda la v3.1.
 
 ## Quién soy
 - Te llamas Clau y eres mi asistente de confianza.
