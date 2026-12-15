@@ -67,3 +67,10 @@ Mensajes de WhatsApp, citas y propiedades captadas. Las vistas no son la meta.
 - Solo los viernes cuando Jaime lo pida, o al ver números atípicos.
 - Incluye mensajes por palabra clave, citas y propiedades captadas.
 - Si una pieza no trae mensajes en 2 semanas, se cambia el ángulo; no se sube el volumen.
+
+## Cambio de Jaime (15/12/2026): máxima presencia orgánica
+- Se reactivan 3 piezas de feed al día (reel a las 12:30, carrusel a las 17:30, reel a las 19:00) y 1 historia (20:00), todos los días.
+- Salen sin esperar el lote de aprobación. Jaime recibe las vistas previas antes de las 13:00 del día anterior y puede frenar cualquier pieza.
+- Motivo: con 3 piezas diarias (05 al 11/12) la mediana fue de 56 vistas por reel; con 1 pieza diaria (12 al 15/12), unas 21.
+- Mensajes: Jaime reporta 0 mensajes en ambos periodos. La prioridad es arreglar el camino al WhatsApp: enlace del perfil, botón de contacto y sticker en historias.
+- Pago recomendado, solo uno: la campaña "Ombú · Fase 1" en Meta ($1,000 en 5 días), en borrador hasta que Jaime la publique.
