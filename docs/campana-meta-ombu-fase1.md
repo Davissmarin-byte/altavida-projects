@@ -1,0 +1,27 @@
+# Campaña Meta · Ombú · Fase 1 (armada en BORRADOR el 14/12/2026, sin publicar, $0 gastado)
+
+Cuenta publicitaria: DIRECCIÓN ALTA VIDA INMUEBLES (1954194178311801), MXN.
+Página: ALTA VIDA Inmuebles (1510217212586754). Instagram: @altavidainmuebles (17841438649282836).
+
+## Campaña: "Ombú · Fase 1 · Conversaciones WhatsApp · Dic 2026" (120248804152710645)
+- Objetivo: Interacción (OUTCOME_ENGAGEMENT). Sin categoría especial.
+- Presupuesto de campaña: $200 MXN diarios. Límite de gasto de seguridad: $1,500 (el mínimo que acepta Meta).
+- Fechas: 16/12/2026 09:00 al 21/12/2026 09:00 (Cancún) = 5 días ≈ $1,000. Si se activa otro día, se mueven las fechas.
+
+## Conjunto de anuncios: "Ombú · Interactuaron IG y FB 365 días · WhatsApp" (120248804207260645)
+- Meta de rendimiento: conversaciones. Destino: WhatsApp.
+- Público: México, de 25 a 65 años.
+  - Audiencias propias: "Interactuaron IG @altavidainmuebles · 365 días" (120248804151080645) y "Interactuaron página FB ALTA VIDA Inmuebles · 365 días" (120248804151220645).
+  - Advantage+ Audience apagado: la fase 1 es solo para gente que ya nos conoce.
+- Ubicaciones: Advantage+ (Facebook, Instagram, historias, reels y Marketplace).
+
+## Anuncios (carrusel, botón "Enviar mensaje por WhatsApp")
+- A · "Ombú A · carrusel depa" (120248804228360645), creative 1169163582251029: 6 tarjetas con fotos del depa y amenidades.
+- B · "Ombú B · Jaime · el que revende no baja" (120248804228450645), creative 1141252585414521: 5 tarjetas con Jaime en la portada.
+- Precio $2,897,000 solo en el texto. Palabra clave para medir: OMBÚAD.
+- Mejoras automáticas de Advantage+ creative: apagadas.
+
+## Antes de publicar (Jaime)
+1. Confirmar que el WhatsApp de la página es el 998 430 9472 (Configuración de la página → WhatsApp).
+2. Confirmar el método de pago y el saldo de la cuenta.
+3. Revisar con Muse (prompt en docs/prompt-muse-ombu.md) y publicar desde Ads Manager.
