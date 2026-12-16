@@ -9,6 +9,10 @@ Los mensajes por palabra clave los reporta Jaime; las vistas, guardados y compar
 | 3 | 15/12 19:03 | IG + FB | Ombú | Carrusel 5 | "En la zona, el que revende no baja precio. Ombú sí bajó" (Jaime en la portada) | Texto: $2,897,000 | OMBÚ2 | Sí (foto) | | | | | |
 | 4 | 16/12 12:30 | IG + FB | Captación de dueños | Carrusel 6 | "¿Tu casa o depa en Cancún sigue sin rentarse?" (Jaime en la portada) | No aplica | RENTAR | Sí (foto) | | | | | |
 | 5 | 16/12 20:00 | IG historia | Ombú | Historia | "Planta baja, nuevo y con 2 cajones" | No | OMBÚ3 | No | | | | | |
+| 6 | 17/12 12:30 | IG + FB | Ombú | Reel 22 s (fotos) | "¿Qué compras en Cancún por menos de 3 millones?" | Rango en gancho; texto ,897,000 | OMBÚ4 | No | | | | | |
+| 7 | 17/12 17:30 | IG + FB | Valor | Carrusel 5 | "3 cosas que reviso antes de que compres en Cancún" (Jaime en la portada) | No | ASESORIA | Sí (foto) | | | | | |
+| 8 | 17/12 19:00 | IG + FB | Estilo de vida | Reel 20 s (video real, club de playa) | "¿Vivir en Cancún? Así se ven tus fines de semana" | No | PLAYA | No | | | | | |
+| 9 | 17/12 20:00 | IG historia | Ombú | Historia | "Ombú bajó de precio · 2 baños completos" | No | OMBÚ5 | No | | | | | |
 
 ## Primera prueba (Romo)
 - Se comparan OMBÚ1 y OMBÚ2: misma propiedad y mismo precio, distinta portada (depa contra Jaime) y distinta palabra clave.
