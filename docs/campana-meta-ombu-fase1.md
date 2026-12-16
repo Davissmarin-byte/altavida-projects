@@ -33,3 +33,8 @@ Página: ALTA VIDA Inmuebles (1510217212586754). Instagram: @altavidainmuebles (
 - Categoría de vivienda: no es obligatoria en México (confirmado por Muse).
 - Validación de Meta en el borrador: sin errores.
 - Pendiente de Jaime: vincular el WhatsApp 998 430 9472 a la página y elegir el público (solo retargeting o retargeting + público frío).
+
+## Decisión del 16/12/2026
+- Jaime delegó la decisión en Clau: solo retargeting (gente que ya interactuó con IG o FB), $500 de presupuesto total en 5 días (unos $100 al día).
+- Si trae WhatsApp reales, la semana siguiente se agregan $500 para público nuevo (fase 2), con autorización de Jaime.
+- El borrador sigue sin publicar y sin errores.
