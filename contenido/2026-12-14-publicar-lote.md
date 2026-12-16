@@ -66,3 +66,4 @@ FIN
 ## Publicado
 - Historia "Ombú bajó de precio" (OMBÚ): 13/12, 19:45, media 18107205563377468.
 - OMBÚ1 (carrusel): salió en Instagram el 14/12 a las 21:42 (Cancún) con Windsor; tarde porque la sesión se reinició a la hora programada. Una sola vez, sin duplicado.
+- OMBÚ2 (carrusel): salió en Instagram el 15/12 a las 19:03 (Cancún) con Windsor. Una sola vez, sin duplicado.
