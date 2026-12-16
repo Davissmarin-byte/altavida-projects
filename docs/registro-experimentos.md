@@ -1,0 +1,16 @@
+# Registro de experimentos de contenido (sistema de aprendizaje continuo, Romo 15/12/2026)
+El resultado que manda: mensajes de WhatsApp con la palabra clave y visitas. Las vistas solo sirven de apoyo.
+Los mensajes por palabra clave los reporta Jaime; las vistas, guardados y compartidos salen de Metricool o Instagram.
+
+| # | Fecha y hora (Cancún) | Red | Propiedad | Formato | Gancho (primeros 3 s / portada) | Precio mostrado | Palabra clave | ¿Jaime a cámara? | 24 h: vistas · likes · coment. · guard. · compart. | 72 h: ídem | WhatsApp | Visitas | Ofertas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 13/12 19:45 | IG historia | Ombú | Historia | "Ombú bajó de precio" | No | OMBÚ | No | | | | | |
+| 2 | 14/12 21:42 | IG + FB | Ombú | Carrusel 7 | "Planta baja, nuevo y listo para estrenar · Terraquia, Av. Huayacán" (foto de la cocina) | Texto: $2,897,000 | OMBÚ1 | No | | | | | |
+| 3 | 15/12 19:03 | IG + FB | Ombú | Carrusel 5 | "En la zona, el que revende no baja precio. Ombú sí bajó" (Jaime en la portada) | Texto: $2,897,000 | OMBÚ2 | Sí (foto) | | | | | |
+| 4 | 16/12 12:30 | IG + FB | Captación de dueños | Carrusel 6 | "¿Tu casa o depa en Cancún sigue sin rentarse?" (Jaime en la portada) | No aplica | RENTAR | Sí (foto) | | | | | |
+| 5 | 16/12 20:00 | IG historia | Ombú | Historia | "Planta baja, nuevo y con 2 cajones" | No | OMBÚ3 | No | | | | | |
+
+## Primera prueba (Romo)
+- Se comparan OMBÚ1 y OMBÚ2: misma propiedad y mismo precio, distinta portada (depa contra Jaime) y distinta palabra clave.
+- La comparación se hace a las 72 horas de OMBÚ2, el 18/12 a las 19:03.
+- Lección registrada: (pendiente)
