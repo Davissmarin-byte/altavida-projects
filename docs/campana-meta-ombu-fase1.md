@@ -25,3 +25,11 @@ Página: ALTA VIDA Inmuebles (1510217212586754). Instagram: @altavidainmuebles (
 1. Confirmar que el WhatsApp de la página es el 998 430 9472 (Configuración de la página → WhatsApp).
 2. Confirmar el método de pago y el saldo de la cuenta.
 3. Revisar con Muse (prompt en docs/prompt-muse-ombu.md) y publicar desde Ads Manager.
+
+## Correcciones del 15/12/2026 (revisión de Muse)
+- El presupuesto pasa de $200 diarios a $1,000 en total, como presupuesto de por vida de la campaña. Meta no gasta más de $1,000.
+- Se quitó el límite de gasto de $1,500: con presupuesto total no hace falta y Meta no lo permite.
+- Fechas: del 16/12 a las 09:00 al 21/12 a las 09:00 (Cancún) = exactamente 5 días. Si se publica otro día, se mueven las dos fechas conservando 5 días.
+- Categoría de vivienda: no es obligatoria en México (confirmado por Muse).
+- Validación de Meta en el borrador: sin errores.
+- Pendiente de Jaime: vincular el WhatsApp 998 430 9472 a la página y elegir el público (solo retargeting o retargeting + público frío).
