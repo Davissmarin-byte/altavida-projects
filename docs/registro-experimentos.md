@@ -12,5 +12,6 @@ Los mensajes por palabra clave los reporta Jaime; las vistas, guardados y compar
 
 ## Primera prueba (Romo)
 - Se comparan OMBÚ1 y OMBÚ2: misma propiedad y mismo precio, distinta portada (depa contra Jaime) y distinta palabra clave.
-- La comparación se hace a las 72 horas de OMBÚ2, el 18/12 a las 19:03.
+- La comparación se hace a las 72 horas de OMBÚ2: viernes 18/12, después de las 19:03.
+- OMBÚ3 no entra en esta prueba: se mide aparte, a sus propias 72 horas.
 - Lección registrada: (pendiente)

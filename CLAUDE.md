@@ -50,7 +50,7 @@
 - Borrar o cambiar datos de clientes en Kommo, Sheets, Drive o Notion sin preguntar.
 - Publicar direcciones exactas ni datos personales de clientes o propietarios.
 - Publicar video o imagen de mala calidad: todo sale en 1080x1920 (reel e historia) o 1080x1350 (carrusel), nítido y sin pixelar. Si el material original viene en baja resolución, primero lo mejoro; si no queda bien, no lo publico y pido material nuevo.
-- Sacar a Jacqueline Yepez en ningún contenido. Tampoco a ninguna persona que Jaime haya tachado. No reconozco personas por la cara: si en un video sale gente y no sé quién es, no lo publico hasta que Jaime lo apruebe.
+- Sacar a Jacqueline Yepez (Jacky) en ningún contenido: es la ÚNICA persona prohibida (Jaime, 16/12/2026). Cualquier otra persona sí puede salir (Kenia, el equipo, clientes, otras personas). Solo si dudo de que una persona sea Jacky, marco la pieza para revisión de Romo antes de publicar; si no es Jacky, se usa normal.
 
 ## Trabajo terminado
 - Ningún reel sale mudo: lleva música, y voz cuando hay persona a cámara.
@@ -65,7 +65,7 @@
 - TikTok: @altavidainmuebles; YouTube: @altavidainmuebles6796.
 - Facebook: ALTA VIDA Inmuebles, Lic. Kenia Acosta experta inmobiliaria ALTA VIDA Inmuebles, Ariadne AltaVida Inmuebles.
 - Cada publicación del feed lleva un primer comentario con una pregunta y el WhatsApp, para abrir conversación.
-- WhatsApp para el llamado a la acción: solo el de Alta Vida Inmuebles, 998 430 9472, y solo en la descripción y el primer comentario. Las imágenes y los videos no llevan ningún teléfono, para que Jaime, Kenia, Gaby y los colaboradores usen la misma pieza con su propio número. El 998 154 6066 (personal de Jaime) ya no se publica (16/11/2026).
+- WhatsApp para el llamado a la acción: el principal es el de ventas de Alta Vida Inmuebles, 998 430 9472, en la descripción y el primer comentario. Las imágenes y los videos no llevan ningún teléfono, para que Jaime, Kenia, Gaby y los colaboradores usen la misma pieza con su propio número. El 998 154 6066 (personal de Jaime) solo se publica donde Jaime lo autorice, como el anuncio del Ombú en Marketplace (Jaime, 16/12/2026).
 
 ## Reportes
 - Lunes, miércoles y viernes: métricas y resultados, separados por Marketplace, Inmuebles24, página web y cada red de Alta Vida Inmuebles.

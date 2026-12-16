@@ -44,3 +44,9 @@ Views, likes, comentarios, guardados, compartidos, mensajes de WhatsApp con la p
 
 ### Primera prueba inmediata
 OMBÚ1 (14 dic, 9:42 p.m.) contra OMBÚ2 (15 dic, 7:03 p.m.): misma propiedad, mismo precio $2,897,000, distinta portada y palabra clave. A las 72 horas comparar WhatsApps y visitas de cada una y reportar cuál portada ganó. Esa es la primera lección registrada del sistema.
+
+---
+## Ajustes de Jaime (16/12/2026); mandan sobre este documento
+- Personas: solo Jacky (Jacqueline Yepez) está prohibida; las demás personas sí salen. Solo se manda a revisión de Romo si hay duda de que sea Jacky.
+- Precio: rango de precio en el gancho de los primeros 3 segundos; el precio exacto, en el texto.
+- WhatsApp: el principal es el 998 430 9472; el personal, 998 154 6066, solo donde Jaime lo autorice.

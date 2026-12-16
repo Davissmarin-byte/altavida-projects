@@ -74,3 +74,8 @@ Mensajes de WhatsApp, citas y propiedades captadas. Las vistas no son la meta.
 - Motivo: con 3 piezas diarias (05 al 11/12) la mediana fue de 56 vistas por reel; con 1 pieza diaria (12 al 15/12), unas 21.
 - Mensajes: Jaime reporta 0 mensajes en ambos periodos. La prioridad es arreglar el camino al WhatsApp: enlace del perfil, botón de contacto y sticker en historias.
 - Pago recomendado, solo uno: la campaña "Ombú · Fase 1" en Meta ($1,000 en 5 días), en borrador hasta que Jaime la publique.
+
+## Decisiones finales de Jaime (16/12/2026) sobre el documento de Romo
+1. Personas: la única persona prohibida es Jacqueline Yepez (Jacky). Kenia, el equipo y cualquier otra persona sí pueden salir. Solo si hay duda de que sea Jacky, la pieza va a revisión de Romo. Queda anulada la regla de marcar a toda persona distinta a Jaime.
+2. Precio: va un precio en rango en el gancho de los primeros 3 segundos de las piezas de venta; el precio exacto, en el texto.
+3. WhatsApp: el principal es el de ventas, 998 430 9472. El personal, 998 154 6066, solo donde Jaime lo autorice (por ejemplo, el anuncio del Ombú en Marketplace).
