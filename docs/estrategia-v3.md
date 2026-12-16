@@ -14,7 +14,7 @@ Mensajes de WhatsApp, citas y propiedades captadas. Las vistas no son la meta.
 - Ombú sale todos los días en al menos una cuenta, con un ángulo distinto. Se suspende la regla de no repetir propiedad.
 - Dónde va el precio:
   - En el texto de la publicación, o se da por mensaje.
-  - Nunca en el video.
+  - En el video, solo como rango en el gancho de los primeros 3 segundos ("¿Qué compras en Cancún por menos de 3 millones?"); el precio exacto, en el texto (Jaime, 16/12/2026).
   - En historias no va el precio; el gancho es "bajó de precio, escribe OMBÚ".
 - Palabra clave única por pieza: OMBÚ1, OMBÚ2… al 998 430 9472.
 - Mensualidad: solo con enganche, plazo y tasa reales. Si falta un dato, va [POR CONFIRMAR — JAIME] y la pieza sale sin mensualidad.
