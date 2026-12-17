@@ -68,3 +68,4 @@ FIN
 - OMBÚ1 (carrusel): salió en Instagram el 14/12 a las 21:42 (Cancún) con Windsor; tarde porque la sesión se reinició a la hora programada. Una sola vez, sin duplicado.
 - OMBÚ2 (carrusel): salió en Instagram el 15/12 a las 19:03 (Cancún) con Windsor. Una sola vez, sin duplicado.
 - RENTAR (carrusel): salió en Instagram el 16/12 con Windsor, media 18093793151271043. Salió un poco después de las 12:30 porque la sesión se reinició.
+- Historia OMBÚ3 (sin precio): salió en Instagram el 16/12 a las 20:01 (Cancún) con Windsor, media 18364213750219728.
