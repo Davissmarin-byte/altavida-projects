@@ -71,3 +71,5 @@ FIN
   - Descripción: 2 recámaras, 2 baños, 87 m², frente a área verde. Terraza con pérgola, camastros, iluminación de noche y 2 cajones. Residencial con 4 albercas, asadores y áreas verdes. El único en planta baja a este precio dentro de Ombú. Agenda tu visita.
 
 ## Publicado
+- Historia OMBÚ5: salió en Instagram el 17/12 a las 20:00 (Cancún) con Windsor, media 18125831897286209.
+- Reel 1 OMBÚ4 (12:30), carrusel ASESORIA (17:30) y Reel 2 PLAYA (19:00): NO salieron. La publicación en el feed pidió aprobación en la app y nadie la contestó a tiempo; get_action_history confirma que no se publicaron. Quedan listos para reusarse.
