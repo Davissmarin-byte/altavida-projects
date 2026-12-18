@@ -89,3 +89,4 @@ FIN
   - Descripción: 5 recámaras (2 funcionan como estudio), 5 baños completos y medio baño, 301 m² de construcción en terreno de 211.47 m². Jardín con alberca, roof garden con terraza techada, cochera techada para 2 autos, frente a parque. Agenda tu visita.
 
 ## Publicado
+- Reel 1 OMBÚ6 v4 (fotos 4K, sin pasillo): salió en Instagram el 18/12 a las 12:31 (Cancún) con Windsor, media 18125087293968853.
