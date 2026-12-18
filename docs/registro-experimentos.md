@@ -16,7 +16,7 @@ Los mensajes por palabra clave los reporta Jaime; las vistas, guardados y compar
 | 10 | 18/12 12:30 | IG + FB | Ombú | Reel 21 s (fotos con movimiento) | "Depa nuevo en planta baja en Cancún por menos de 3 millones" | Rango en gancho; texto $2,897,000 | OMBÚ6 | No | | | | | |
 | 11 | 18/12 17:30 | IG + FB | Real Aurora (preventa) | Carrusel 6 (renders) | "Departamento en Cancún por menos de 2.5 millones" | Rango en portada; texto desde $2,303,729 | AURORA2 | No | | | | | |
 | 12 | 18/12 19:00 | IG + FB | Aqua Lote 8 | Reel 33 s (video real, Jaime con voz) | "Casa con alberca en Cancún por menos de 8 millones" | Rango en gancho; texto $7,650,000 | AQUA8 | Sí (video y voz) | | | | | |
-| 13 | 18/12 20:00 | IG historia | Ombú | Historia | "Ombú bajó de precio · entras sin escaleras" | No | OMBÚ7 | No | | | | | |
+| 13 | 18/12 20:00 | IG historia | Ombú | Historia | "Estrena en planta baja" | No | OMBÚ7 | No | | | | | |
 
 ## Primera prueba (Romo)
 - Se comparan OMBÚ1 y OMBÚ2: misma propiedad y mismo precio, distinta portada (depa contra Jaime) y distinta palabra clave.

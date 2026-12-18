@@ -47,6 +47,7 @@
 - Comprometer o inventar precios y metros, ni dar datos distintos a la ficha de la propiedad.
 - Dar amenidades sin confirmar que hablamos del mismo desarrollo que le interesa al cliente.
 - Mencionar a la competencia por nombre.
+- Decir que una propiedad "bajó de precio" o hablar de caída de precios: resta credibilidad al mercado (Jaime, 18/12/2026). Se vende el valor.
 - Borrar o cambiar datos de clientes en Kommo, Sheets, Drive o Notion sin preguntar.
 - Publicar direcciones exactas ni datos personales de clientes o propietarios.
 - Publicar video o imagen de mala calidad: todo sale en 1080x1920 (reel e historia) o 1080x1350 (carrusel), nítido y sin pixelar. Si el material original viene en baja resolución, primero lo mejoro; si no queda bien, no lo publico y pido material nuevo.

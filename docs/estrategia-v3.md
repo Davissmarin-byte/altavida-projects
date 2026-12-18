@@ -10,12 +10,12 @@ Mensajes de WhatsApp, citas y propiedades captadas. Las vistas no son la meta.
 - Amenidades del residencial: 4 albercas, asadores y gran extensión de áreas verdes.
 - Del depa: terraza con pérgola, camastros, iluminación de noche y 2 cajones.
 - Se mantienen de la ficha: 2 recámaras, 2 baños, 87 m², planta baja, frente a área verde.
-- Ángulo: los dueños que revenden en la zona no bajan precio; Ombú sí. Sin nombrar a la competencia.
+- Ángulo (Jaime, 18/12/2026): se vende el valor, no la rebaja. Nuevo para estrenar, planta baja, ubicación, amenidades y cuánto te compra tu dinero. Nunca "bajó de precio" ni "el que revende no baja": habla mal del mercado y resta credibilidad.
 - Ombú sale todos los días en al menos una cuenta, con un ángulo distinto. Se suspende la regla de no repetir propiedad.
 - Dónde va el precio:
   - En el texto de la publicación, o se da por mensaje.
   - En el video, solo como rango en el gancho de los primeros 3 segundos ("¿Qué compras en Cancún por menos de 3 millones?"); el precio exacto, en el texto (Jaime, 16/12/2026).
-  - En historias no va el precio; el gancho es "bajó de precio, escribe OMBÚ".
+  - En historias el gancho es de valor ("Estrena en planta baja", "Nuevo, por menos de 3 millones", "Te lo enseño en persona"), nunca "bajó de precio" (Jaime, 18/12/2026).
 - Palabra clave única por pieza: OMBÚ1, OMBÚ2… al 998 430 9472.
 - Mensualidad: solo con enganche, plazo y tasa reales. Si falta un dato, va [POR CONFIRMAR — JAIME] y la pieza sale sin mensualidad.
 - IA (Higgsfield, voz de Remi): antes de gastar, decirle a Jaime cuántos créditos quedan y cuánto cuesta cada pieza.
@@ -79,3 +79,9 @@ Mensajes de WhatsApp, citas y propiedades captadas. Las vistas no son la meta.
 1. Personas: la única persona prohibida es Jacqueline Yepez (Jacky). Kenia, el equipo y cualquier otra persona sí pueden salir. Solo si hay duda de que sea Jacky, la pieza va a revisión de Romo. Queda anulada la regla de marcar a toda persona distinta a Jaime.
 2. Precio: va un precio en rango en el gancho de los primeros 3 segundos de las piezas de venta; el precio exacto, en el texto.
 3. WhatsApp: el principal es el de ventas, 998 430 9472. El personal, 998 154 6066, solo donde Jaime lo autorice (por ejemplo, el anuncio del Ombú en Marketplace).
+
+
+## Regla de comunicación de Jaime (18/12/2026)
+- Nunca decir que una propiedad "bajó de precio", "rebajó" o que "el que revende no baja". Hablar de caída de precios le quita credibilidad al mercado y a la plusvalía que vendemos.
+- Se vende el valor: producto nuevo, ubicación, amenidades, qué te compra tu dinero (precio en rango) y la atención de Jaime en persona.
+- Urgencia solo si es real y confirmada por Jaime.

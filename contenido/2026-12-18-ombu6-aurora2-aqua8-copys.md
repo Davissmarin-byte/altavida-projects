@@ -76,8 +76,9 @@ Casa con alberca en Cancún por menos de 8 millones: te la enseño por dentro. �
 FIN
 
 ## Historia · 20:00 · Ombú · OMBÚ7 (sin precio)
-- Imagen: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/8e4643aa-5926-4a4a-a65e-a0a570923031.jpg
-- "Ombú bajó de precio · Planta baja: entras sin escaleras, frente a área verde · Escribe OMBÚ7 por WhatsApp · Toca el enlace del perfil".
+- Imagen v2 (18/12, sin "bajó de precio" por regla de Jaime): https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/c5a577db-3dec-4858-b876-5333bb87d361.jpg
+- "Estrena en planta baja · Entras sin escaleras, frente a área verde y con 2 cajones · Escribe OMBÚ7 por WhatsApp · Toca el enlace del perfil".
+- La v1 ("Ombú bajó de precio") queda en Drive sin usar.
 - Lista para el sticker de enlace a WhatsApp: si alguien del equipo la vuelve a subir desde la app, el sticker va sobre la parte oscura, debajo del texto.
 
 ## Kit personal (Jaime y Kenia: Marketplace y estados de WhatsApp)
