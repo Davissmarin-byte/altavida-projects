@@ -35,7 +35,7 @@ Copy:
 FIN
 
 ## Reel 2 · 19:00 · Ombú · OMBÚ8 (24 s)
-- Video: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/1764b0e6-97ca-419a-8c39-72703e3ee704.mp4
+- Video: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/42986e69-ffbe-4ace-9555-4b553ec5e3cb.mp4
 - v2 (18/12, Jaime: "se ven los techos"): fotos originales 4K del Ombú, escenas completas y distintas a las del viernes (cocina con barra, estufa, baño con cancel, recámara con clósets, entrada en planta baja). Gancho "¿Qué compras en Av. Huayacán por menos de 3 millones?". Música 02.
 - Experimento: pregunta (OMBÚ8) contra afirmación (OMBÚ6, viernes); mismo producto, misma ubicación.
 Copy:

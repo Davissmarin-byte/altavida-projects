@@ -91,3 +91,4 @@ Mensajes de WhatsApp, citas y propiedades captadas. Las vistas no son la meta.
 - Nunca recortar fotos que solo enseñen techos: cada escena muestra el espacio completo (piso, muebles, acabados).
 - Usar siempre el material original en alta calidad de la carpeta de la propiedad (Ombú: "Ombu venta", 19Uolr6b2bbltosA7t2KyMKOmfHt32u8e, 25 fotos 4K y videos DJI) y alternar escenas: no repetir las mismas fotos en piezas seguidas.
 - Reels dinámicos: 8 a 10 cortes de 2 s con zoom o paneo, gancho en el primer corte y cierre con invitación a la visita.
+- Prohibida la foto del pasillo exterior amarillo del Ombú (n22_1, n22_6 e IMG del pasillo de la carpeta "Ombu venta"): "no dice nada, no vende" (Jaime, 18/12/2026).

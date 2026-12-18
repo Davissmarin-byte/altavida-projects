@@ -14,7 +14,7 @@ Personas:
 Teléfono: ninguno dentro de imágenes ni videos; solo el 998 430 9472 en el texto.
 
 ## Reel 1 · 12:30 · Ombú · OMBÚ6 (21 s)
-- Video: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/f4a389eb-900d-48e3-a08b-9345bdc5cfd1.mp4
+- Video: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/553f55b2-6dab-4692-8ba3-a2e309e349c0.mp4
 - Gancho (rango): "Depa nuevo en planta baja en Av. Huayacán por menos de 3 millones" (v2, 18/12: ubicación que la gente conoce, regla de Jaime).
 - v3 (18/12, Jaime: "se ven los techos"): fotos originales 4K del Ombú (carpeta "Ombu venta"), escena completa, 9 cortes rápidos con zoom y paneo: puerta, cocina con barra, cocina, baño con espejo redondo, recámara, celosía con área verde, entrada en planta baja. Música 01.
 - Experimento: cambia solo el gancho frente a OMBÚ4 (pregunta contra afirmación con "planta baja").
@@ -76,7 +76,7 @@ Casa con alberca en Cancún por menos de 8 millones: te la enseño por dentro. �
 FIN
 
 ## Historia · 20:00 · Ombú · OMBÚ7 (sin precio)
-- Imagen v3 (18/12: sin "bajó de precio" y con "Av. Huayacán · zona Vía Cumbres", reglas de Jaime): https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/2aca5bae-7624-4400-90e4-59b2c7cf7d30.jpg
+- Imagen v3 (18/12: sin "bajó de precio" y con "Av. Huayacán · zona Vía Cumbres", reglas de Jaime): https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/a7c682b1-3ea1-4afd-a45c-10230a1a1233.jpg
 - "Estrena en planta baja · Entras sin escaleras, frente a área verde y con 2 cajones · Escribe OMBÚ7 por WhatsApp · Toca el enlace del perfil".
 - La v1 ("Ombú bajó de precio") queda en Drive sin usar.
 - Lista para el sticker de enlace a WhatsApp: si alguien del equipo la vuelve a subir desde la app, el sticker va sobre la parte oscura, debajo del texto.
