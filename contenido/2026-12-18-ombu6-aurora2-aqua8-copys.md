@@ -14,9 +14,9 @@ Personas:
 Teléfono: ninguno dentro de imágenes ni videos; solo el 998 430 9472 en el texto.
 
 ## Reel 1 · 12:30 · Ombú · OMBÚ6 (21 s)
-- Video: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/644feec4-3533-4ae6-ab16-0ac2a2e4060c.mp4
+- Video: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/f4a389eb-900d-48e3-a08b-9345bdc5cfd1.mp4
 - Gancho (rango): "Depa nuevo en planta baja en Av. Huayacán por menos de 3 millones" (v2, 18/12: ubicación que la gente conoce, regla de Jaime).
-- Fotos reales con movimiento suave. Cierre: "Agenda tu visita este fin · Escribe OMBÚ6 por WhatsApp". Música 01 (lounge tropical).
+- v3 (18/12, Jaime: "se ven los techos"): fotos originales 4K del Ombú (carpeta "Ombu venta"), escena completa, 9 cortes rápidos con zoom y paneo: puerta, cocina con barra, cocina, baño con espejo redondo, recámara, celosía con área verde, entrada en planta baja. Música 01.
 - Experimento: cambia solo el gancho frente a OMBÚ4 (pregunta contra afirmación con "planta baja").
 Copy:
 Depa nuevo en planta baja en Av. Huayacán, por menos de 3 millones. 🏡

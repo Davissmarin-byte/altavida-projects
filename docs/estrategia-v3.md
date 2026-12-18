@@ -86,3 +86,8 @@ Mensajes de WhatsApp, citas y propiedades captadas. Las vistas no son la meta.
 - Se vende el valor: producto nuevo, ubicación, amenidades, qué te compra tu dinero (precio en rango) y la atención de Jaime en persona.
 - Urgencia solo si es real y confirmada por Jaime.
 - Ubicación (Jaime, 18/12/2026): no toda la gente conoce "Ombú". En ganchos y portadas va lo que la gente sí ubica: "Av. Huayacán, zona Vía Cumbres". Ombú y Terraquia pasan al texto como dato secundario. Esto reemplaza la regla anterior de no decir "Vía Cumbres".
+
+## Regla de material visual (Jaime, 18/12/2026)
+- Nunca recortar fotos que solo enseñen techos: cada escena muestra el espacio completo (piso, muebles, acabados).
+- Usar siempre el material original en alta calidad de la carpeta de la propiedad (Ombú: "Ombu venta", 19Uolr6b2bbltosA7t2KyMKOmfHt32u8e, 25 fotos 4K y videos DJI) y alternar escenas: no repetir las mismas fotos en piezas seguidas.
+- Reels dinámicos: 8 a 10 cortes de 2 s con zoom o paneo, gancho en el primer corte y cierre con invitación a la visita.
