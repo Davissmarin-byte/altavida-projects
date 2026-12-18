@@ -48,6 +48,7 @@
 - Dar amenidades sin confirmar que hablamos del mismo desarrollo que le interesa al cliente.
 - Mencionar a la competencia por nombre.
 - Decir que una propiedad "bajó de precio" o hablar de caída de precios: resta credibilidad al mercado (Jaime, 18/12/2026). Se vende el valor.
+- Ubicación del Ombú: en ganchos y portadas va "Av. Huayacán, zona Vía Cumbres", que es lo que la gente conoce; "Ombú" va como dato secundario en el texto (Jaime, 18/12/2026).
 - Borrar o cambiar datos de clientes en Kommo, Sheets, Drive o Notion sin preguntar.
 - Publicar direcciones exactas ni datos personales de clientes o propietarios.
 - Publicar video o imagen de mala calidad: todo sale en 1080x1920 (reel e historia) o 1080x1350 (carrusel), nítido y sin pixelar. Si el material original viene en baja resolución, primero lo mejoro; si no queda bien, no lo publico y pido material nuevo.

@@ -85,3 +85,4 @@ Mensajes de WhatsApp, citas y propiedades captadas. Las vistas no son la meta.
 - Nunca decir que una propiedad "bajó de precio", "rebajó" o que "el que revende no baja". Hablar de caída de precios le quita credibilidad al mercado y a la plusvalía que vendemos.
 - Se vende el valor: producto nuevo, ubicación, amenidades, qué te compra tu dinero (precio en rango) y la atención de Jaime en persona.
 - Urgencia solo si es real y confirmada por Jaime.
+- Ubicación (Jaime, 18/12/2026): no toda la gente conoce "Ombú". En ganchos y portadas va lo que la gente sí ubica: "Av. Huayacán, zona Vía Cumbres". Ombú y Terraquia pasan al texto como dato secundario. Esto reemplaza la regla anterior de no decir "Vía Cumbres".

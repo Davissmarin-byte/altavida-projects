@@ -14,13 +14,13 @@ Personas:
 Teléfono: ninguno dentro de imágenes ni videos; solo el 998 430 9472 en el texto.
 
 ## Reel 1 · 12:30 · Ombú · OMBÚ6 (21 s)
-- Video: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/aacf62b0-73b3-46c1-9dda-c9f5e008e02b.mp4
-- Gancho (rango): "Depa nuevo en planta baja en Cancún por menos de 3 millones".
+- Video: https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/644feec4-3533-4ae6-ab16-0ac2a2e4060c.mp4
+- Gancho (rango): "Depa nuevo en planta baja en Av. Huayacán por menos de 3 millones" (v2, 18/12: ubicación que la gente conoce, regla de Jaime).
 - Fotos reales con movimiento suave. Cierre: "Agenda tu visita este fin · Escribe OMBÚ6 por WhatsApp". Música 01 (lounge tropical).
 - Experimento: cambia solo el gancho frente a OMBÚ4 (pregunta contra afirmación con "planta baja").
 Copy:
-Depa nuevo en planta baja en Cancún, por menos de 3 millones. 🏡
-📍 Ombú, Terraquia · Av. Huayacán
+Depa nuevo en planta baja en Av. Huayacán, por menos de 3 millones. 🏡
+📍 Av. Huayacán, zona Vía Cumbres · Residencial Ombú, Terraquia
 💰 $2,897,000
 🛏️ 2 recámaras · 2 baños · 87 m²
 🚶 Planta baja: entras sin escaleras, frente a área verde
@@ -76,7 +76,7 @@ Casa con alberca en Cancún por menos de 8 millones: te la enseño por dentro. �
 FIN
 
 ## Historia · 20:00 · Ombú · OMBÚ7 (sin precio)
-- Imagen v2 (18/12, sin "bajó de precio" por regla de Jaime): https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/c5a577db-3dec-4858-b876-5333bb87d361.jpg
+- Imagen v3 (18/12: sin "bajó de precio" y con "Av. Huayacán · zona Vía Cumbres", reglas de Jaime): https://d2ol7oe51mr4n9.cloudfront.net/user_3JsohseMLvk5UX6KfnkQqlJqD2E/2aca5bae-7624-4400-90e4-59b2c7cf7d30.jpg
 - "Estrena en planta baja · Entras sin escaleras, frente a área verde y con 2 cajones · Escribe OMBÚ7 por WhatsApp · Toca el enlace del perfil".
 - La v1 ("Ombú bajó de precio") queda en Drive sin usar.
 - Lista para el sticker de enlace a WhatsApp: si alguien del equipo la vuelve a subir desde la app, el sticker va sobre la parte oscura, debajo del texto.
